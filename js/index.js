@@ -4,10 +4,17 @@ if (bannerSliderElement && window.Swiper) {
   new window.Swiper(bannerSliderElement, {
     loop: true,
     slidesPerView: 1,
+    spaceBetween: 0,
     speed: 600,
-    autoHeight: true,
+    autoHeight: false,
     grabCursor: true,
     allowTouchMove: true,
+    threshold: 5,
+    breakpoints: {
+      768: {
+        autoHeight: true,
+      },
+    },
     autoplay: {
       delay: 5000,
       disableOnInteraction: false,
