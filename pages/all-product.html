@@ -1,0 +1,1783 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="../dist/output.css" rel="stylesheet" />
+    <title>فروشگاه سوپریم کالا</title>
+  </head>
+  <body class="pb-[calc(96px+env(safe-area-inset-bottom))] lg:pb-0">
+    <!-- Site header -->
+    <!-- Shipping notice -->
+    <div class="flex h-10 items-center justify-center bg-[#00AB7E] px-3 text-white lg:h-12">
+      <div class="flex items-center gap-2 text-sm lg:gap-3 lg:text-base">
+        <span>ارسال رایگان در خرید بالای <strong class="font-bold">۲ میلیون</strong> باشه</span>
+        <span
+          class="flex size-[23px] shrink-0 items-center justify-center rounded-full bg-white text-[#00AB7E] lg:size-[26px]"
+        >
+          <svg class="size-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M19 12H5m0 0 6-6m-6 6 6 6"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+      </div>
+    </div>
+
+    <!-- Main header row -->
+    <header class="sticky top-0 z-50 h-21.25 bg-white md:border-b md:border-[#D8D7D8] lg:h-34">
+      <div
+        class="container-custom mx-auto flex h-full items-center justify-between px-5 lg:gap-8 xl:px-0"
+      >
+        <div class="flex">
+          <a
+            class="flex w-40.25 shrink-0 items-center gap-1.5 lg:w-50 lg:gap-1.75"
+            href="/"
+            aria-label="سوپریم کالا"
+          >
+            <img src="/assets/icons/main-logo.svg" alt="" />
+            <span class="flex flex-col items-start gap-[1.33px] leading-tight">
+              <span class="text-[14px] font-bold text-black lg:text-[18px]">سوپریم کالا</span>
+              <span class="text-[11px] font-normal whitespace-nowrap text-[#777777] lg:text-[14px]">
+                لوازم بهداشتی و آرایشی
+              </span>
+            </span>
+          </a>
+
+          <div
+            class="ms-10 hidden h-14 w-122.5 min-w-0 flex-1 items-center rounded-full bg-[#F5F5F5] px-4 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 lg:flex"
+            role="search"
+            data-desktop-search-box
+          >
+            <button
+              class="flex min-w-0 flex-1 flex-row-reverse items-center text-right text-sm text-[#6E6E6F] focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
+              type="button"
+              aria-label="باز کردن جستجو"
+              aria-haspopup="dialog"
+              aria-controls="site-search-dialog"
+              aria-expanded="false"
+              data-search-trigger="desktop"
+            >
+              <span class="ms-4 min-w-0 flex-1">جستجو کنید...</span>
+              <svg class="size-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12.5" cy="12.5" r="8.6" stroke="currentColor" stroke-width="1.7" />
+                <path
+                  d="m19 19 5.2 5.2"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="hidden shrink-0 items-center gap-3 lg:flex">
+          <a
+            class="flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border border-[#D8D7D8] text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
+            href="#"
+          >
+            <img src="/assets/icons/user-icon.svg" alt="" />
+            <span>حساب کاربری</span>
+          </a>
+          <a
+            class="relative flex size-13.5 items-center justify-center rounded-full border-[4px] border-[#00AB7E] bg-[#4FC6A4]"
+            href="#"
+            aria-label="سبد خرید"
+          >
+            <span
+              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-white"
+              >۰</span
+            >
+            <img src="/assets/icons/shopping-basket.svg" alt="" />
+          </a>
+        </div>
+
+        <button
+          class="flex size-11.25 shrink-0 items-center justify-center rounded-full bg-[#F7F7F7] text-[#6E6E6F] transition-[opacity,translate,scale] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-95 motion-reduce:duration-0 lg:hidden"
+          type="button"
+          aria-label="جستجو"
+          aria-haspopup="dialog"
+          aria-controls="site-search-dialog"
+          aria-expanded="false"
+          data-search-trigger="mobile"
+        >
+          <svg class="size-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="7.2" stroke="currentColor" stroke-width="1.6" />
+            <path
+              d="m16.2 16.2 4.4 4.4"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <!-- Desktop navigation row -->
+    <nav
+      class="sticky top-[96px] z-40 hidden h-18 bg-[#F7F7F7] transition-all duration-300 ease-out max-xl:px-5 lg:top-[135px] lg:block"
+      aria-label="ناوبری اصلی"
+      data-header-navigation
+    >
+      <div class="container-custom mx-auto flex h-full items-center justify-between">
+        <ul class="flex h-full items-center gap-8 text-[16px]">
+          <li class="h-full">
+            <button
+              class="group group-aria-expanded:text-primary relative flex h-full items-center gap-3 text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E] focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
+              type="button"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="category-mega-menu"
+              data-desktop-mega-trigger
+            >
+              <svg
+                class="size-6 text-black transition-colors group-hover:text-[#00AB7E] group-aria-expanded:text-[#00AB7E]"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <rect x="1" y="1" width="10" height="10" rx="3" />
+                <rect x="13" y="1" width="10" height="10" rx="3" />
+                <rect x="1" y="13" width="10" height="10" rx="3" />
+                <rect x="13" y="13" width="10" height="10" rx="3" />
+              </svg>
+              <span>دسته‌بندی‌ها</span>
+              <span
+                class="pointer-events-none absolute -bottom-0.5 left-1/2 hidden -translate-x-1/2 text-[#00AB7E] group-aria-expanded:block"
+                aria-hidden="true"
+                >✦</span
+              >
+            </button>
+          </li>
+          <li class="h-full">
+            <a
+              class="relative flex h-full items-center pb-1 font-bold text-black transition-colors duration-200 hover:text-[#008D69]"
+              href="/"
+              aria-current="page"
+            >
+              خانه
+              <img
+                class="absolute bottom-[18px] left-1/2 h-2 w-3.5 -translate-x-1/2"
+                src="/assets/icons/header-vector.svg"
+                alt=""
+              />
+            </a>
+          </li>
+          <li>
+            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
+              >فروشگاه</a
+            >
+          </li>
+          <li>
+            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
+              >درباره ما</a
+            >
+          </li>
+          <li>
+            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
+              >تماس باما</a
+            >
+          </li>
+        </ul>
+        <a
+          class="flex h-12 items-center gap-2 rounded-full border border-[#E22C2C] px-4 text-[16px] font-medium text-[#E12929] transition-colors duration-200 hover:bg-[#E12929] hover:text-white"
+          href="#"
+        >
+          <span class="flex size-9 items-center justify-center rounded-full text-white">
+            <img class="size-8" src="/assets/icons/hot-price-icon-white.svg" alt="" />
+          </span>
+          <span>تخفیفات شگفت‌انگیز</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Responsive category mega menu -->
+    <div
+      class="pointer-events-none invisible fixed inset-0 z-[70] opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0"
+      data-mega-overlay
+      aria-hidden="true"
+      inert
+    >
+      <button
+        class="absolute inset-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
+        type="button"
+        aria-label="بستن منوی دسته‌بندی‌ها"
+        data-mega-backdrop
+        tabindex="-1"
+      ></button>
+
+      <section
+        class="absolute inset-x-0 top-0 bottom-0 flex translate-y-2 flex-col overflow-hidden bg-white opacity-0 transition-[opacity,translate] duration-200 ease-out motion-reduce:duration-0 lg:top-[245px] lg:right-[70px] lg:bottom-auto lg:h-[465px] lg:max-w-[1050px] lg:translate-y-2 lg:rounded-3xl lg:shadow-[0_8px_32px_#00000018]"
+        id="category-mega-menu"
+        role="dialog"
+        aria-modal="true"
+        aria-label="دسته‌بندی محصولات"
+        data-mega-panel
+      >
+        <!-- Mobile category menu -->
+        <div class="flex h-screen flex-1 flex-col lg:hidden">
+          <div class="flex shrink-0 items-center gap-3 px-4 py-5">
+            <form
+              class="flex h-12 min-w-0 flex-1 items-center gap-2.5 rounded-full border border-[#E5E5E5] px-4 transition-shadow focus-within:ring-2 focus-within:ring-[#00AB7E]/20"
+              role="search"
+              data-mega-search-form
+            >
+              <button
+                class="flex size-7 shrink-0 items-center justify-center rounded-full text-[#6E6E6F] focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
+                type="submit"
+                aria-label="جستجو"
+              >
+                <svg class="size-5.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="10.8" cy="10.8" r="7.2" stroke="currentColor" stroke-width="1.5" />
+                  <path
+                    d="m16.2 16.2 4.4 4.4"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </button>
+              <input
+                class="text-primary min-w-0 flex-1 bg-transparent text-right text-sm outline-none placeholder:text-[#777777]"
+                type="search"
+                placeholder="جستجو کنید..."
+                aria-label="جستجو در دسته‌بندی‌ها"
+              />
+            </form>
+          </div>
+          <div class="flex min-h-0 flex-1 gap-4 px-5 pb-3">
+            <nav
+              class="w-[137px] shrink-0 overflow-y-auto overscroll-contain rounded-xl bg-[#F7F7F7] p-1 py-1.5"
+              aria-label="دسته‌بندی محصولات"
+              data-mobile-category-list
+            ></nav>
+            <div
+              class="min-w-0 flex-1 overflow-y-auto overscroll-contain pe-1 transition-opacity duration-150 motion-reduce:duration-0"
+              data-mobile-submenu-content
+            ></div>
+          </div>
+        </div>
+
+        <!-- Desktop category menu -->
+        <div class="hidden h-full min-h-0 gap-5 p-3 lg:flex">
+          <nav
+            class="w-[235px] shrink-0 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
+            aria-label="دسته‌بندی محصولات"
+            data-desktop-category-list
+          ></nav>
+          <div
+            class="min-w-0 flex-1 overflow-y-auto px-2 pt-3 pb-5 transition-opacity duration-150 motion-reduce:duration-0"
+            data-desktop-submenu-content
+          ></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Search overlay and responsive search interfaces -->
+    <div
+      class="pointer-events-none fixed inset-0 z-[100] opacity-0 transition-opacity duration-300 ease-out motion-reduce:duration-0"
+      data-search-overlay
+      aria-hidden="true"
+      inert
+    >
+      <button
+        class="absolute inset-0 hidden bg-black/40 opacity-0 transition-opacity duration-300 ease-out motion-reduce:duration-0 lg:block"
+        type="button"
+        aria-label="بستن جستجو"
+        data-search-backdrop
+        tabindex="-1"
+      ></button>
+
+      <section
+        class="absolute inset-0 flex h-[100dvh] translate-x-3 translate-y-2 scale-[0.98] flex-col bg-white opacity-0 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 lg:inset-auto lg:top-20 lg:left-1/2 lg:h-auto lg:max-h-[calc(100dvh-64px)] lg:w-[512px] lg:-translate-x-1/2 lg:overflow-hidden lg:rounded-4xl lg:p-2 lg:shadow-[0_16px_60px_#00000026]"
+        role="dialog"
+        id="site-search-dialog"
+        aria-modal="true"
+        aria-label="جستجو در فروشگاه"
+        data-search-dialog
+      >
+        <!-- Mobile search layout -->
+        <div class="flex h-full min-h-0 flex-col lg:hidden">
+          <div class="flex items-center gap-5 px-5 pt-5 pb-7">
+            <button
+              class="flex size-8 shrink-0 items-center justify-center rounded-full transition-transform duration-200 focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-90 motion-reduce:transition-none"
+              type="button"
+              aria-label="بازگشت"
+              data-search-close
+              data-mobile-search-close
+            >
+              <img src="/assets/icons/arrow-right-round.svg" alt="" />
+            </button>
+            <form
+              class="flex h-14 min-w-0 flex-1 items-center rounded-full bg-[#F5F5F5] px-4 transition-shadow duration-200 focus-within:ring-2 focus-within:ring-[#00AB7E]/15"
+              role="search"
+              data-mobile-search-form
+            >
+              <input
+                class="text-primary me-3 min-w-0 flex-1 bg-transparent text-right text-sm outline-none placeholder:text-[#777777]"
+                type="search"
+                placeholder="جستجو کنید..."
+                aria-label="جستجو در محصولات"
+                data-mobile-search-input
+              />
+              <button
+                class="flex size-9 shrink-0 items-center justify-center rounded-full text-black transition-colors hover:bg-black/5 focus-visible:ring-2 focus-visible:ring-[#00AB7E] motion-reduce:transition-none"
+                type="submit"
+                aria-label="جستجو"
+              >
+                <svg class="size-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="10.8" cy="10.8" r="7.2" stroke="currentColor" stroke-width="1.6" />
+                  <path
+                    d="m16.2 16.2 4.4 4.4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <div class="min-h-0 flex-1 overflow-y-auto px-5 pb-8" data-mobile-search-content>
+            <section class="pt-5" aria-labelledby="mobile-popular-searches">
+              <h2
+                id="mobile-popular-searches"
+                class="text-right text-sm font-medium text-[#474647]"
+              >
+                جستجوهای پرطرفدار
+              </h2>
+              <div class="mt-3 flex flex-wrap gap-2.5">
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="آبرسان"
+                >
+                  آبرسان
+                </button>
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="مراقبت پوستی"
+                >
+                  مراقبت پوستی
+                </button>
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="گابرینی"
+                >
+                  گابرینی
+                </button>
+              </div>
+            </section>
+
+            <section class="mt-7" aria-labelledby="mobile-related-categories">
+              <h2
+                id="mobile-related-categories"
+                class="text-right text-sm font-medium text-[#474647]"
+              >
+                دسته‌بندی‌های مرتبط
+              </h2>
+              <div class="mt-3 flex flex-wrap gap-2.5">
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="آبرسان"
+                >
+                  آبرسان
+                </button>
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="مراقبت پوستی"
+                >
+                  مراقبت پوستی
+                </button>
+                <button
+                  class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                  type="button"
+                  data-search-term="گابرینی"
+                >
+                  گابرینی
+                </button>
+              </div>
+            </section>
+
+            <section
+              class="mt-7"
+              aria-labelledby="mobile-search-results-title"
+              data-mobile-search-results
+            >
+              <h2
+                id="mobile-search-results-title"
+                class="mb-4 text-right text-sm font-medium text-[#474647]"
+              >
+                نتایج جستجو
+              </h2>
+              <div class="space-y-3">
+                <a
+                  class="flex min-h-[124px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0_4px_20px_#00000008]"
+                  href="/pages/single-product.html"
+                >
+                  <img
+                    class="size-22.5 shrink-0 object-contain"
+                    src="./assets/images/cream-image.png"
+                    alt=""
+                  />
+                  <div class="min-w-0 flex-1 text-right">
+                    <p class="line-clamp-1 text-[14px] leading-6 font-medium text-black">
+                      ژل آبرسان قوی پرایم حجم 50 میلی لیتر
+                    </p>
+                    <div class="mt-4 flex items-center gap-1.5">
+                      <span
+                        class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                        >۱۱٪</span
+                      >
+                      <del class="text-[11px] text-[#969596]">۶۸۰٬۰۰۰ تومان</del>
+                    </div>
+                    <p class="mt-0.5 text-[13px] text-[#474647]">
+                      <span class="font-semibold text-[#00AB7E]">۶۰۰٬۰۰۰</span> تومان
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex min-h-[124px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0_4px_20px_#00000008]"
+                  href="/pages/single-product.html"
+                >
+                  <img
+                    class="size-22.5 shrink-0 object-contain"
+                    src="./assets/images/shampo-product.png"
+                    alt=""
+                  />
+                  <div class="min-w-0 flex-1 text-right">
+                    <p class="line-clamp-1 text-[14px] leading-6 font-medium text-black">
+                      فوم شستشو صورت مدل Activit مناسب پوست چرب
+                    </p>
+                    <div class="mt-4 flex items-center gap-1.5">
+                      <span
+                        class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                        >۱۷٪</span
+                      >
+                      <del class="text-[11px] text-[#969596]">۱٬۵۰۰٬۰۰۰ تومان</del>
+                    </div>
+                    <p class="mt-0.5 text-[13px] text-[#474647]">
+                      <span class="font-semibold text-[#00AB7E]">۱٬۲۲۸٬۰۰۰</span> تومان
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex min-h-[124px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0_4px_20px_#00000008]"
+                  href="/pages/single-product.html"
+                >
+                  <img
+                    class="size-22.5 shrink-0 object-contain"
+                    src="./assets/images/cream-image.png"
+                    alt=""
+                  />
+                  <div class="min-w-0 flex-1 text-right">
+                    <p class="line-clamp-1 text-[14px] leading-6 font-medium text-black">
+                      ژل شستشو صورت دیپ سنس
+                    </p>
+                    <div class="mt-4 flex items-center gap-1.5">
+                      <span
+                        class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                        >۲۸٪</span
+                      >
+                      <del class="text-[11px] text-[#969596]">۸۷۰٬۰۰۰ تومان</del>
+                    </div>
+                    <p class="mt-0.5 text-[13px] text-[#474647]">
+                      <span class="font-semibold text-[#00AB7E]">۸۷۰٬۰۰۰</span> تومان
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex min-h-[124px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0_4px_20px_#00000008]"
+                  href="/pages/single-product.html"
+                >
+                  <img
+                    class="size-22.5 shrink-0 object-contain"
+                    src="./assets/images/shampo-product.png"
+                    alt=""
+                  />
+                  <div class="min-w-0 flex-1 text-right">
+                    <p class="line-clamp-1 text-[14px] leading-6 font-medium text-black">
+                      ژل روغن برنزه‌کننده بدن وازلین مدل گلدن گلو
+                    </p>
+                    <div class="mt-4 flex items-center gap-1.5">
+                      <span
+                        class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                        >۳٪</span
+                      >
+                      <del class="text-[11px] text-[#969596]">۱٬۵۰۰٬۰۰۰ تومان</del>
+                    </div>
+                    <p class="mt-0.5 text-[13px] text-[#474647]">
+                      <span class="font-semibold text-[#00AB7E]">۱٬۴۵۰٬۰۰۰</span> تومان
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Desktop search popup -->
+        <div class="hidden min-h-0 flex-col lg:flex">
+          <form
+            class="flex h-14 shrink-0 items-center rounded-full bg-[#F5F5F5] px-3 transition-shadow duration-200 focus-within:ring-2 focus-within:ring-[#00AB7E]/15"
+            role="search"
+            data-desktop-search-form
+          >
+            <button
+              class="flex size-7 shrink-0 items-center justify-center text-[#777777]"
+              type="submit"
+              aria-label="جستجو"
+            >
+              <svg class="size-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12.5" cy="12.5" r="8.6" stroke="currentColor" stroke-width="1.7" />
+                <path
+                  d="m19 19 5.2 5.2"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <input
+              class="text-primary ms-3 min-w-0 flex-1 bg-transparent text-right text-sm outline-none placeholder:text-[#777777]"
+              type="search"
+              placeholder="جستجو کنید..."
+              aria-label="جستجو در محصولات"
+              data-desktop-search-input
+            />
+            <button
+              class="flex size-8 shrink-0 items-center justify-center rounded-full text-[#141B34] transition-all duration-200 hover:bg-black/5 focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-90 motion-reduce:transition-none"
+              type="button"
+              aria-label="بستن جستجو"
+              data-search-close
+            >
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="m6 6 12 12M18 6 6 18"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </form>
+
+          <div class="min-h-0 flex-1 overflow-y-auto px-3 pb-7" data-desktop-search-content>
+            <div data-desktop-search-suggestions>
+              <section class="mt-6" data-recent-searches aria-labelledby="recent-searches-title">
+                <div class="flex items-center justify-between">
+                  <h2 id="recent-searches-title" class="text-base font-semibold text-black">
+                    جستجوهای اخیر
+                  </h2>
+                  <button
+                    class="text-xs text-[#777777] transition-colors hover:text-[#121113]"
+                    type="button"
+                    data-clear-recent
+                  >
+                    پاک کردن
+                  </button>
+                </div>
+                <div class="mt-3 flex flex-wrap justify-start gap-2">
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="ژل آبرسان"
+                  >
+                    ژل آبرسان
+                  </button>
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="پرایم"
+                  >
+                    پرایم
+                  </button>
+                </div>
+              </section>
+              <section class="mt-8" aria-labelledby="desktop-popular-searches">
+                <h2
+                  id="desktop-popular-searches"
+                  class="text-right text-base font-semibold text-black"
+                >
+                  جستجوهای پرطرفدار
+                </h2>
+                <div class="mt-3 flex flex-wrap justify-start gap-2">
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="آبرسان"
+                  >
+                    آبرسان
+                  </button>
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="مراقبت پوستی"
+                  >
+                    مراقبت پوستی
+                  </button>
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="گابرینی"
+                  >
+                    گابرینی
+                  </button>
+                </div>
+              </section>
+            </div>
+
+            <div class="hidden" data-desktop-search-results>
+              <section class="mt-5" aria-labelledby="desktop-related-categories">
+                <h2
+                  id="desktop-related-categories"
+                  class="text-right text-sm font-semibold text-black"
+                >
+                  دسته‌بندی‌های مرتبط
+                </h2>
+                <div class="mt-3 flex flex-wrap justify-start gap-2">
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="آبرسان"
+                  >
+                    آبرسان
+                  </button>
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="مراقبت پوستی"
+                  >
+                    مراقبت پوستی
+                  </button>
+                  <button
+                    class="text-tertiary rounded-full border border-[#12111314] px-3 py-1.5 text-xs transition-colors hover:border-[#009B72]"
+                    type="button"
+                    data-search-term="گابرینی"
+                  >
+                    گابرینی
+                  </button>
+                </div>
+              </section>
+              <section class="mt-6" aria-labelledby="desktop-search-results-title">
+                <h2
+                  id="desktop-search-results-title"
+                  class="text-secondary mb-3 text-sm font-medium"
+                >
+                  نتایج جستجو
+                </h2>
+                <div class="space-y-3">
+                  <a
+                    class="flex min-h-[122px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4"
+                    href="/pages/single-product.html"
+                  >
+                    <img
+                      class="size-22.5 shrink-0 object-contain"
+                      src="./assets/images/cream-image.png"
+                      alt=""
+                    />
+                    <div class="min-w-0 flex-1 text-right">
+                      <p class="line-clamp-1 text-sm font-medium text-black">
+                        ژل آبرسان قوی پرایم حجم 50 میلی لیتر
+                      </p>
+                      <div class="mt-4 flex items-center gap-1.5">
+                        <span
+                          class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                          >۱۱٪</span
+                        ><del class="text-xs text-[#969596]">۶۸۰٬۰۰۰ تومان</del>
+                      </div>
+                      <p class="mt-0.5 text-sm text-[#474647]">
+                        <span class="font-semibold text-[#00AB7E]">۶۰۰٬۰۰۰</span> تومان
+                      </p>
+                    </div>
+                  </a>
+                  <a
+                    class="flex min-h-[122px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4"
+                    href="/pages/single-product.html"
+                  >
+                    <img
+                      class="size-22.5 shrink-0 object-contain"
+                      src="./assets/images/shampo-product.png"
+                      alt=""
+                    />
+                    <div class="min-w-0 flex-1 text-right">
+                      <p class="line-clamp-1 text-sm font-medium text-black">
+                        فوم شستشو صورت مدل Activit مناسب پوست چرب
+                      </p>
+                      <div class="mt-4 flex items-center gap-1.5">
+                        <span
+                          class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                          >۱۷٪</span
+                        ><del class="text-xs text-[#969596]">۱٬۵۰۰٬۰۰۰ تومان</del>
+                      </div>
+                      <p class="mt-0.5 text-sm text-[#474647]">
+                        <span class="font-semibold text-[#00AB7E]">۱٬۲۲۸٬۰۰۰</span> تومان
+                      </p>
+                    </div>
+                  </a>
+                  <a
+                    class="flex min-h-[122px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4"
+                    href="/pages/single-product.html"
+                  >
+                    <img
+                      class="size-22.5 shrink-0 object-contain"
+                      src="./assets/images/cream-image.png"
+                      alt=""
+                    />
+                    <div class="min-w-0 flex-1 text-right">
+                      <p class="line-clamp-1 text-sm font-medium text-black">
+                        ژل شستشو صورت دیپ سنس
+                      </p>
+                      <div class="mt-4 flex items-center gap-1.5">
+                        <span
+                          class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                          >۲۸٪</span
+                        ><del class="text-xs text-[#969596]">۸۷۰٬۰۰۰ تومان</del>
+                      </div>
+                      <p class="mt-0.5 text-sm text-[#474647]">
+                        <span class="font-semibold text-[#00AB7E]">۸۷۰٬۰۰۰</span> تومان
+                      </p>
+                    </div>
+                  </a>
+                  <a
+                    class="flex min-h-[122px] items-center gap-3 rounded-2xl border border-[#0000000A] bg-white p-4"
+                    href="/pages/single-product.html"
+                  >
+                    <img
+                      class="size-22.5 shrink-0 object-contain"
+                      src="./assets/images/shampo-product.png"
+                      alt=""
+                    />
+                    <div class="min-w-0 flex-1 text-right">
+                      <p class="line-clamp-1 text-sm font-medium text-black">
+                        ژل روغن برنزه‌کننده بدن وازلین مدل گلدن گلو
+                      </p>
+                      <div class="mt-4 flex items-center gap-1.5">
+                        <span
+                          class="flex h-4.5 items-center rounded-full bg-[#E12929] px-1.5 text-xs font-semibold text-white"
+                          >۳٪</span
+                        ><del class="text-xs text-[#969596]">۱٬۵۰۰٬۰۰۰ تومان</del>
+                      </div>
+                      <p class="mt-0.5 text-sm text-[#474647]">
+                        <span class="font-semibold text-[#00AB7E]">۱٬۴۵۰٬۰۰۰</span> تومان
+                      </p>
+                    </div>
+                  </a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <main>
+      <nav
+        aria-label="مسیر صفحه"
+        class="text-disabled mt-6 mb-14 flex items-center gap-2 px-2 px-7.5 text-xs md:items-start md:pt-6 md:text-base"
+      >
+        <a href="/">خانه</a
+        ><span aria-hidden="true" class="text-base"
+          ><img src="/assets/icons/arrow-left-01-round (1).svg" alt=""
+        /></span>
+        <a href="/pages/all-product.html">مراقبت پوست</a
+        ><span aria-hidden="true" class="text-base"
+          ><img src="/assets/icons/arrow-left-01-round (1).svg" alt=""
+        /></span>
+        <span>پرایم</span>
+      </nav>
+      <section
+        id="products"
+        aria-label="فهرست محصولات"
+        class="mt-20 mb-6 grid items-start gap-6 px-7.5 md:mb-25 lg:grid-cols-[280px_minmax(0,1fr)]"
+      >
+        <aside
+          class="product-filter-panel hidden rounded-2xl border border-[#d9d9d9] p-6 lg:block"
+          aria-label="فیلترهای محصولات"
+        >
+          <div class="mb-1 flex items-center justify-between">
+            <h2 class="text-lg font-bold md:text-xl">فیلترها</h2>
+            <button
+              type="button"
+              data-clear-products
+              class="cursor-pointer text-base font-medium text-[#00AB7E]"
+            >
+              حذف فیلترها
+            </button>
+          </div>
+          <section class="product-filter-group" data-filter-group="price">
+            <button
+              type="button"
+              class="product-filter-heading"
+              aria-expanded="true"
+              aria-controls="product-price-options"
+              data-filter-disclosure
+            >
+              <span>محدوده قیمت</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="product-price-options" class="product-filter-options">
+              <div class="product-price-fields" dir="rtl">
+                <label
+                  ><span>از</span
+                  ><span class="product-price-field"
+                    ><input
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="off"
+                      aria-label="حداقل قیمت به تومان"
+                      data-price-input="min"
+                      value="۱,۲۰۰,۰۰۰"
+                    /><span>تومان</span></span
+                  ></label
+                >
+                <label
+                  ><span>تا</span
+                  ><span class="product-price-field"
+                    ><input
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="off"
+                      aria-label="حداکثر قیمت به تومان"
+                      data-price-input="max"
+                      value="۱۲۰,۰۰۰,۰۰۰"
+                    /><span>تومان</span></span
+                  ></label
+                >
+              </div>
+              <div class="product-price-slider" dir="rtl">
+                <span class="product-price-track" aria-hidden="true"></span>
+                <input
+                  type="range"
+                  min="0"
+                  max="120000000"
+                  step="100000"
+                  value="0"
+                  data-price-range="min"
+                  aria-label="حداقل قیمت"
+                />
+                <input
+                  type="range"
+                  min="0"
+                  max="120000000"
+                  step="100000"
+                  value="120000000"
+                  data-price-range="max"
+                  aria-label="حداکثر قیمت"
+                />
+              </div>
+              <div class="product-price-captions">
+                <span>گران‌ترین</span><span>ارزان‌ترین</span>
+              </div>
+            </div>
+          </section>
+          <section class="product-filter-group" data-filter-group="brand">
+            <button
+              type="button"
+              class="product-filter-heading"
+              aria-expanded="true"
+              aria-controls="product-brand-options"
+              data-filter-disclosure
+            >
+              <span>برند</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="product-brand-options" class="product-filter-options product-brand-options">
+              <label class="product-check-row"
+                ><span class="product-latin-label">ATOUSA ROYAL</span
+                ><span class="product-check-text">آتوسا رویال</span
+                ><input
+                  type="checkbox"
+                  name="brand"
+                  value="atousa-royal"
+                  data-product-filter="brand" /><span
+                  class="product-check-box"
+                  aria-hidden="true"
+                ></span
+              ></label>
+              <label class="product-check-row"
+                ><span class="product-latin-label">ADARISE</span
+                ><span class="product-check-text">آدارز</span
+                ><input
+                  type="checkbox"
+                  name="brand"
+                  value="adarise"
+                  data-product-filter="brand" /><span
+                  class="product-check-box"
+                  aria-hidden="true"
+                ></span
+              ></label>
+            </div>
+          </section>
+          <section class="product-filter-group" data-filter-group="category">
+            <button
+              type="button"
+              class="product-filter-heading"
+              aria-expanded="false"
+              aria-controls="product-category-options"
+              data-filter-disclosure
+            >
+              <span>دسته‌بندی</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="product-category-options" class="product-filter-options" hidden>
+              <label class="product-category-search"
+                ><input
+                  type="search"
+                  placeholder="جستجو کنید..."
+                  aria-label="جستجو در دسته‌بندی‌ها"
+                  data-category-search /><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle
+                    cx="10.8"
+                    cy="10.8"
+                    r="7.2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  ></circle>
+                  <path
+                    d="m16.2 16.2 4.4 4.4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  ></path></svg
+              ></label>
+              <div class="product-category-options" data-category-options></div>
+            </div>
+          </section>
+          <section class="product-filter-group" data-filter-group="color">
+            <button
+              type="button"
+              class="product-filter-heading"
+              aria-expanded="true"
+              aria-controls="product-color-options"
+              data-filter-disclosure
+            >
+              <span>رنگ</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="product-color-options" class="product-filter-options product-color-options">
+              <label class="product-color-choice" aria-label="قهوه‌ای گلبهی"
+                ><input type="checkbox" value="brown-peach" data-product-filter="color" /><span
+                  data-swatch="brown-peach"
+                ></span
+              ></label>
+              <label class="product-color-choice" aria-label="گلبهی تیره"
+                ><input type="checkbox" value="peach-dark" data-product-filter="color" /><span
+                  data-swatch="peach-dark"
+                ></span
+              ></label>
+              <label class="product-color-choice" aria-label="گلبهی"
+                ><input type="checkbox" value="peach" data-product-filter="color" /><span
+                  data-swatch="peach"
+                ></span
+              ></label>
+              <label class="product-color-choice" aria-label="گلبهی روشن"
+                ><input type="checkbox" value="peach-light" data-product-filter="color" /><span
+                  data-swatch="peach-light"
+                ></span
+              ></label>
+              <label class="product-color-choice" aria-label="کرم"
+                ><input type="checkbox" value="cream" data-product-filter="color" /><span
+                  data-swatch="cream"
+                ></span
+              ></label>
+              <label class="product-color-choice" aria-label="زرد روشن"
+                ><input type="checkbox" value="yellow" data-product-filter="color" /><span
+                  data-swatch="yellow"
+                ></span
+              ></label>
+            </div>
+          </section>
+          <section class="product-filter-group" data-filter-group="manufacturer">
+            <button
+              type="button"
+              class="product-filter-heading"
+              aria-expanded="false"
+              aria-controls="product-manufacturer-options"
+              data-filter-disclosure
+            >
+              <span>برند سازنده</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="product-manufacturer-options" class="product-filter-options" hidden>
+              <p class="product-filter-empty">
+                اطلاعات برند سازنده برای محصولات فعلی ثبت نشده است.
+              </p>
+            </div>
+          </section>
+          <section class="product-filter-group product-filter-toggle-group">
+            <label class="product-toggle-row"
+              ><span>ارسال رایگان</span
+              ><input type="checkbox" data-product-filter="freeShipping" /><span
+                class="product-toggle"
+                aria-hidden="true"
+              ></span
+            ></label>
+          </section>
+          <section class="product-filter-group product-filter-toggle-group">
+            <label class="product-toggle-row"
+              ><span>نزدیک انقضا</span
+              ><input type="checkbox" data-product-filter="nearExpiration" /><span
+                class="product-toggle"
+                aria-hidden="true"
+              ></span
+            ></label>
+          </section>
+        </aside>
+        <div class="min-w-0">
+          <div class="mobile-product-toolbar" data-mobile-product-toolbar>
+            <label class="mobile-product-search">
+              <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="10.8" cy="10.8" r="7.2" stroke="currentColor" stroke-width="1.6" />
+                <path
+                  d="m16.2 16.2 4.4 4.4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                placeholder="جستجو در محصولات..."
+                aria-label="جستجو در محصولات"
+                data-product-search
+              />
+            </label>
+            <button
+              type="button"
+              class="mobile-product-action"
+              data-open-product-filter
+              aria-haspopup="dialog"
+              aria-controls="mobile-product-filter"
+              aria-expanded="false"
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path d="M4 6h16M7 12h10m-7 6h4" stroke-linecap="round" />
+              </svg>
+              فیلترها
+            </button>
+            <button
+              type="button"
+              class="mobile-product-action"
+              data-open-product-sort
+              aria-haspopup="dialog"
+              aria-controls="mobile-product-sort"
+              aria-expanded="false"
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path
+                  d="M8 5v14m0 0-3-3m3 3 3-3M16 19V5m0 0-3 3m3-3 3 3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              مرتب‌سازی
+            </button>
+          </div>
+          <div class="mb-5 flex min-h-2 items-center justify-between gap-3 lg:mb-6 lg:min-h-6">
+            <div class="text-muted hidden flex-wrap items-center gap-x-4 gap-y-2 text-sm lg:flex">
+              <span class="text-primary flex items-center gap-2 font-semibold"
+                ><svg
+                  class="size-5 shrink-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <path d="M8 3v18m-4-4 4 4 4-4M12 4h10M12 8h8M12 12h6M12 16h3"></path></svg
+                >مرتب‌سازی براساس:</span
+              >
+              <button
+                type="button"
+                data-sort="newest"
+                aria-pressed="true"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+              >
+                جدیدترین
+              </button>
+              <button
+                type="button"
+                data-sort="sales"
+                aria-pressed="false"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+                disabled=""
+                title="اطلاعات این گزینه در داده‌های فعلی موجود نیست"
+              >
+                پرفروش‌ترین
+              </button>
+              <button
+                type="button"
+                data-sort="popular"
+                aria-pressed="false"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+                disabled=""
+                title="اطلاعات این گزینه در داده‌های فعلی موجود نیست"
+              >
+                محبوب‌ترین
+              </button>
+              <button
+                type="button"
+                data-sort="low"
+                aria-pressed="false"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+              >
+                ارزان‌ترین
+              </button>
+              <button
+                type="button"
+                data-sort="high"
+                aria-pressed="false"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+              >
+                گران‌ترین
+              </button>
+              <button
+                type="button"
+                data-sort="relevant"
+                aria-pressed="false"
+                class="aria-pressed:text-brand-700 cursor-pointer disabled:cursor-default"
+              >
+                مرتبط‌ترین
+              </button>
+            </div>
+            <p class="text-muted shrink-0 text-sm">
+              <span data-product-count="" aria-live="polite" class="text-primary font-semibold"
+                >۴</span
+              >
+              محصول
+            </p>
+          </div>
+
+          <div
+            data-product-grid=""
+            class="grid min-w-0 grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4"
+          >
+            <!-- Product 1 -->
+            <article
+              class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
+            >
+              <figure class="aspect-square w-full shrink-0">
+                <a href="/pages/single-product.html">
+                  <img
+                    class="object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="/assets/images/cream-image.png"
+                    alt="cream image"
+                  />
+                </a>
+              </figure>
+              <!-- product-card__vertical info -->
+              <div class="">
+                <span
+                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  >کرم‌های مراقبت پوست</span
+                >
+                <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
+                  <!-- sales product-cart__rating -->
+                  <img class="md:size-4.5" src="/assets/icons/Star.svg" alt="" />
+                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                </div>
+                <!-- sales product-cart__price -->
+                <div class="pt-4">
+                  <!-- product-cart__price discount -->
+                  <div class="flex items-center gap-2">
+                    <!-- discount badge -->
+                    <div
+                      class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
+                    >
+                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                    </div>
+                    <del class="text-disabled text-xs font-normal line-through md:text-sm"
+                      >۸۷۰٬۰۰۰ تومان</del
+                    >
+                  </div>
+                  <!-- product-cart__price -->
+                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <span
+                      class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
+                    >
+                      ۸۷۰٬۰۰۰
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article
+              class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
+            >
+              <figure class="aspect-square w-full shrink-0">
+                <a href="/pages/single-product.html">
+                  <img
+                    class="object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="/assets/images/cream-image.png"
+                    alt="cream image"
+                  />
+                </a>
+              </figure>
+              <!-- product-card__vertical info -->
+              <div class="">
+                <span
+                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  >کرم‌های مراقبت پوست</span
+                >
+                <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
+                  <!-- sales product-cart__rating -->
+                  <img class="md:size-4.5" src="/assets/icons/Star.svg" alt="" />
+                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                </div>
+                <!-- sales product-cart__price -->
+                <div class="pt-4">
+                  <!-- product-cart__price discount -->
+                  <div class="flex items-center gap-2">
+                    <!-- discount badge -->
+                    <div
+                      class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
+                    >
+                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                    </div>
+                    <del class="text-disabled text-xs font-normal line-through md:text-sm"
+                      >۸۷۰٬۰۰۰ تومان</del
+                    >
+                  </div>
+                  <!-- product-cart__price -->
+                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <span
+                      class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
+                    >
+                      ۸۷۰٬۰۰۰
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- Product 3 -->
+            <article
+              class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
+            >
+              <figure class="aspect-square w-full shrink-0">
+                <a href="/pages/single-product.html">
+                  <img
+                    class="object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="/assets/images/cream-image.png"
+                    alt="cream image"
+                  />
+                </a>
+              </figure>
+              <!-- product-card__vertical info -->
+              <div class="">
+                <span
+                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  >کرم‌های مراقبت پوست</span
+                >
+                <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
+                  <!-- sales product-cart__rating -->
+                  <img class="md:size-4.5" src="/assets/icons/Star.svg" alt="" />
+                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                </div>
+                <!-- sales product-cart__price -->
+                <div class="pt-4">
+                  <!-- product-cart__price discount -->
+                  <div class="flex items-center gap-2">
+                    <!-- discount badge -->
+                    <div
+                      class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
+                    >
+                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                    </div>
+                    <del class="text-disabled text-xs font-normal line-through md:text-sm"
+                      >۸۷۰٬۰۰۰ تومان</del
+                    >
+                  </div>
+                  <!-- product-cart__price -->
+                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <span
+                      class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
+                    >
+                      ۸۷۰٬۰۰۰
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- Product 4 -->
+            <article
+              class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
+            >
+              <figure class="aspect-square w-full shrink-0">
+                <a href="/pages/single-product.html">
+                  <img
+                    class="object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="/assets/images/cream-image.png"
+                    alt="cream image"
+                  />
+                </a>
+              </figure>
+              <!-- product-card__vertical info -->
+              <div class="">
+                <span
+                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  >کرم‌های مراقبت پوست</span
+                >
+                <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
+                  <!-- sales product-cart__rating -->
+                  <img class="md:size-4.5" src="/assets/icons/Star.svg" alt="" />
+                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                </div>
+                <!-- sales product-cart__price -->
+                <div class="pt-4">
+                  <!-- product-cart__price discount -->
+                  <div class="flex items-center gap-2">
+                    <!-- discount badge -->
+                    <div
+                      class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
+                    >
+                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                    </div>
+                    <del class="text-disabled text-xs font-normal line-through md:text-sm"
+                      >۸۷۰٬۰۰۰ تومان</del
+                    >
+                  </div>
+                  <!-- product-cart__price -->
+                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <span
+                      class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
+                    >
+                      ۸۷۰٬۰۰۰
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
+            >
+              <figure class="aspect-square w-full shrink-0">
+                <a href="/pages/single-product.html">
+                  <img
+                    class="object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="/assets/images/cream-image.png"
+                    alt="cream image"
+                  />
+                </a>
+              </figure>
+              <!-- product-card__vertical info -->
+              <div class="">
+                <span
+                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  >کرم‌های مراقبت پوست</span
+                >
+                <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
+                  <!-- sales product-cart__rating -->
+                  <img class="md:size-4.5" src="/assets/icons/Star.svg" alt="" />
+                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                </div>
+                <!-- sales product-cart__price -->
+                <div class="pt-4">
+                  <!-- product-cart__price discount -->
+                  <div class="flex items-center gap-2">
+                    <!-- discount badge -->
+                    <div
+                      class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
+                    >
+                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                    </div>
+                    <del class="text-disabled text-xs font-normal line-through md:text-sm"
+                      >۸۷۰٬۰۰۰ تومان</del
+                    >
+                  </div>
+                  <!-- product-cart__price -->
+                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <span
+                      class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
+                    >
+                      ۸۷۰٬۰۰۰
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p
+            data-products-empty=""
+            hidden=""
+            role="status"
+            class="text-muted rounded-2xl bg-white px-5 py-12 text-center text-sm"
+          >
+            محصولی با این فیلترها پیدا نشد.
+          </p>
+          <nav
+            aria-label="صفحه‌بندی"
+            class="mt-10 flex items-center justify-center gap-2"
+            dir="rtl"
+          >
+            <!-- صفحه قبل -->
+            <!-- <button
+              type="button"
+              aria-label="صفحه قبلی"
+              class="text-muted hover:border-brand-700 hover:bg-brand-700 flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#E6E7E9] transition-colors duration-200 hover:text-white"
+            >
+              <img src="/assets/icons/arrow-right.svg" alt="" class="size-5" />
+            </button> -->
+
+            <!-- شماره صفحات -->
+            <button
+              type="button"
+              aria-current="page"
+              class="flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#00AB7E] bg-[#00AB7E] text-[18px] font-medium text-white transition-colors duration-200 hover:border-[#00AB7E]"
+            >
+              ۱
+            </button>
+
+            <button
+              type="button"
+              class="text-muted hover:border-brand-700 flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#E6E7E9] text-[18px] transition-colors duration-200"
+            >
+              ۲
+            </button>
+
+            <button
+              type="button"
+              class="text-muted hover:border-brand-700 flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#E6E7E9] text-[18px] transition-colors duration-200"
+            >
+              ۳
+            </button>
+
+            <span class="text-muted flex size-[40.5px] items-center justify-center">...</span>
+
+            <button
+              type="button"
+              class="text-muted hover:border-brand-700 flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#E6E7E9] text-[18px] transition-colors duration-200"
+            >
+              ۸
+            </button>
+
+            <!-- صفحه بعد -->
+            <!-- <button
+              type="button"
+              aria-label="صفحه بعدی"
+              class="text-muted hover:border-brand-700 hover:bg-brand-700 flex size-[40.5px] items-center justify-center rounded-[10px] border border-[#E6E7E9] transition-colors duration-200 hover:text-white"
+            >
+              <img src="/assets/icons/arrow-left.svg" alt="" class="size-5" />
+            </button> -->
+          </nav>
+        </div>
+      </section>
+      <dialog id="mobile-product-filter" class="mobile-filter-dialog" aria-label="فیلتر محصولات">
+        <div class="mobile-filter-shell">
+          <header class="mobile-filter-header">
+            <button type="button" class="mobile-filter-clear" data-mobile-clear-filters>
+              حذف فیلترها
+            </button>
+            <div class="filter-brand-mark" aria-label="پاپیون">
+              <strong>پاپیون</strong>
+              <svg viewBox="0 0 36 36" aria-hidden="true">
+                <path
+                  d="M16.9 17.2C11.6 5.2 4.2 2.8 2.1 7.4c-2 4.4 3.4 10.2 14.8 12.2-8.3-1.1-12 2.7-10 6.4 2.1 3.6 6.3 2.5 11.1-4.6-4.2 8.8-2.1 13.1 1.1 12.8 3.2-.3 4.4-5 0-14.4 5.3 11.7 11.8 13.4 13.8 9.3 2.1-4.4-3.8-9.4-14.4-11.5 8.4 1 11.7-2.7 9.8-6.1-1.9-3.4-6.3-2.5-10.8 4.7 4-8.4 2.2-12.7-1-12.4-3.3.3-4.3 5.1.4 15.4Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <button
+              type="button"
+              class="mobile-dialog-close"
+              data-close-product-dialog
+              aria-label="بستن فیلترها"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="m6 6 12 12M18 6 6 18" stroke-linecap="round" />
+              </svg>
+            </button>
+          </header>
+          <div class="mobile-filter-context">
+            <strong>فیلتر محصولات</strong><span>آرایش لب</span>
+          </div>
+          <div class="mobile-filter-content" data-mobile-filter-content></div>
+          <footer class="mobile-filter-footer">
+            <button type="button" class="mobile-filter-cancel" data-close-product-dialog>
+              انصراف
+            </button>
+            <button type="button" class="mobile-filter-apply" data-apply-product-filters>
+              اعمال فیلترها
+            </button>
+          </footer>
+        </div>
+      </dialog>
+      <dialog id="mobile-product-sort" class="mobile-filter-dialog" aria-label="مرتب‌سازی محصولات">
+        <div class="mobile-filter-shell">
+          <header class="mobile-filter-header">
+            <div class="filter-brand-mark" aria-label="پاپیون">
+              <strong>پاپیون</strong
+              ><svg viewBox="0 0 36 36" aria-hidden="true">
+                <path
+                  d="M16.9 17.2C11.6 5.2 4.2 2.8 2.1 7.4c-2 4.4 3.4 10.2 14.8 12.2-8.3-1.1-12 2.7-10 6.4 2.1 3.6 6.3 2.5 11.1-4.6-4.2 8.8-2.1 13.1 1.1 12.8 3.2-.3 4.4-5 0-14.4 5.3 11.7 11.8 13.4 13.8 9.3 2.1-4.4-3.8-9.4-14.4-11.5 8.4 1 11.7-2.7 9.8-6.1-1.9-3.4-6.3-2.5-10.8 4.7 4-8.4 2.2-12.7-1-12.4-3.3.3-4.3 5.1.4 15.4Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <button
+              type="button"
+              class="mobile-dialog-close"
+              data-close-product-dialog
+              aria-label="بستن مرتب‌سازی"
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="m6 6 12 12M18 6 6 18" stroke-linecap="round" />
+              </svg>
+            </button>
+          </header>
+          <div class="mobile-filter-context"><strong>مرتب‌سازی براساس</strong><span></span></div>
+          <div class="mobile-sort-options" role="group" aria-label="مرتب‌سازی بر اساس">
+            <button type="button" data-sort="newest" aria-pressed="true">جدیدترین</button>
+            <button type="button" data-sort="sales" aria-pressed="false" disabled>
+              پرفروش‌ترین
+            </button>
+            <button type="button" data-sort="popular" aria-pressed="false" disabled>
+              محبوب‌ترین
+            </button>
+            <button type="button" data-sort="low" aria-pressed="false">ارزان‌ترین</button>
+            <button type="button" data-sort="high" aria-pressed="false">گران‌ترین</button>
+            <button type="button" data-sort="relevant" aria-pressed="false">مرتبط‌ترین</button>
+          </div>
+        </div>
+      </dialog>
+    </main>
+    <div class="max-sm:bg-white">
+      <footer>
+        <!-- newsletter Subscription -->
+        <div class="relative rounded-t-[20px] bg-[#F3DFC1] pt-10 pb-15 md:py-15">
+          <img
+            class="absolute bottom-0 left-0 aspect-square size-[203.57px]"
+            src="/assets/icons/speaker-icon.svg"
+            alt=""
+          />
+          <div class="container-custom flex items-end justify-between max-xl:px-5 max-md:flex-col">
+            <!-- title & info -->
+            <div class="z-10 md:w-102">
+              <p class="text-[18px] leading-[100%] font-semibold md:text-[24px]">
+                عضویت در خبرنامه
+              </p>
+              <p class="pt-2 text-sm leading-6 font-normal md:text-base md:leading-7">
+                با عضویت در خبرنامه سوپریم‌کالا، از جدیدترین محصولات، تخفیف‌ها و نکات تخصصی مراقبت
+                پوست باخبر شوید.
+              </p>
+            </div>
+            <!-- submit input -->
+            <div
+              class="z-10 flex h-13.25 w-full items-center rounded-full bg-white py-1.5 pr-4 pl-1.5 max-sm:mt-5 md:w-99 md:py-2 md:pl-2"
+            >
+              <input
+                name="newsletter-subscription-input"
+                placeholder="ایمیل خود را وارد کنید"
+                type="email"
+                class="ronded-full placeholder:txet-sm placeholder:txet-tertiary flex h-full flex-1 text-sm outline-none placeholder:font-normal focus:ring-0 md:placeholder:text-base"
+                type="text"
+              />
+              <a
+                class="bg-primary mt-0 flex h-full items-center justify-center rounded-[50px] px-4 text-[14px] font-normal text-white md:px-5 md:py-3 md:text-base"
+                href="#"
+              >
+                عضویت
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#F7F7F7] pt-15 pb-5 md:pb-10">
+          <div class="container-custom">
+            <!-- Achievement -->
+            <div class="grid grid-cols-2 gap-6 px-5 md:grid-cols-4 xl:px-0">
+              <!-- Achievement-item -->
+              <div class="flex flex-col items-center gap-5 md:flex-row">
+                <figure class="size-15">
+                  <img class="size-full" src="/assets/icons/Logistics-icon.svg" alt="" />
+                </figure>
+                <span
+                  class="txet-[14px] text-center font-semibold whitespace-nowrap text-black md:text-[18px]"
+                  >وارد کننده مستقیم اجناس</span
+                >
+              </div>
+              <!-- Achievement-item -->
+              <div class="flex flex-col items-center gap-5 md:flex-row">
+                <figure class="size-15">
+                  <img class="size-full" src="/assets/icons/price-icon.svg" alt="" />
+                </figure>
+                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                  >مناسب ترین قیمت</span
+                >
+              </div>
+              <!-- Achievement-item -->
+              <div class="flex flex-col items-center gap-5 md:flex-row">
+                <figure class="size-15">
+                  <img class="size-full" src="/assets/icons/original-icon.svg" alt="" />
+                </figure>
+                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                  >محصولات 100 دصد اورجینال</span
+                >
+              </div>
+              <!-- Achievement-item -->
+              <div class="flex flex-col items-center gap-5 md:flex-row">
+                <figure class="size-15">
+                  <img class="size-full" src="/assets/icons/Background-icon.svg" alt="" />
+                </figure>
+                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                  >با 13 سال سابقه درخشان
+                </span>
+              </div>
+            </div>
+            <!-- footer like's -->
+            <div class="mt-10 grid grid-cols-2 gap-8 gap-y-10 px-5 md:mt-20 md:grid-cols-4 xl:px-0">
+              <!-- col-1 -->
+              <div class="flex flex-col">
+                <span
+                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >لینک های کاربردی</span
+                >
+                <ul class="flex flex-col gap-6">
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">سوپریم بلاگ</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">درباره ما</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">تماس با ما</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">سوالات متداول</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">شرایط و قوانین</a>
+                  </li>
+                </ul>
+              </div>
+              <!-- col-2 -->
+              <div class="flex flex-col">
+                <span
+                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >خدمات مشتریان</span
+                >
+                <ul class="flex flex-col gap-6">
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">پاسخ به پرسش‌های متداول</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">رویه‌های بازگرداندن کالا</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">شرایط استفاده</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">حریم خصوصی</a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a href="">گزارش باگ</a>
+                  </li>
+                </ul>
+              </div>
+              <!-- col-3 -->
+              <div class="col-span-2 flex flex-col md:col-span-1">
+                <span
+                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >راه های ارتباطی</span
+                >
+                <ul class="flex flex-col gap-6">
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a class="flex gap-2.5" href="">
+                      <img src="/assets/icons/phone-icon.svg" alt="" />
+                      <span>021-22147912</span>
+                    </a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a class="flex gap-2.5" href="">
+                      <img src="/assets/icons/clock-icon.svg" alt="" />
+                      <span>شنبه تا پنجشنبه ۱۱ صبح تا ۸ ظهر</span>
+                    </a>
+                  </li>
+                  <li class="text-secondary text-[14px] font-normal md:text-base">
+                    <a class="flex items-start gap-2.5" href="">
+                      <img src="/assets/icons/location-icon.svg" alt="" />
+                      <span class="leading-7.5"
+                        >تهران سعادت آباد میدان کاج پاساژ سروستان طبقه اول پلاک ۴۷</span
+                      >
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <!-- col-4 -->
+              <div class="col-span-2 flex flex-col md:col-span-1">
+                <span
+                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >نمادهای اعتماد</span
+                >
+                <ul class="flex gap-2">
+                  <li class="">
+                    <img
+                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                      src="/assets/icons/symbol-1.svg"
+                      alt=""
+                    />
+                  </li>
+                  <li class="">
+                    <img
+                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                      src="/assets/icons/symbol-2.svg"
+                      alt=""
+                    />
+                  </li>
+                  <li class="">
+                    <img
+                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                      src="/assets/icons/symbol-3.svg"
+                      alt=""
+                    />
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="mt-12.5 flex justify-center text-sm md:mt-15 md:text-base">
+            تمام حقوق این سایت محفوظ است
+          </p>
+        </div>
+      </footer>
+    </div>
+    <script src="../js/site-navigation.js" defer></script>
+    <script src="../js/product-listing.js" defer></script>
+  </body>
+</html>

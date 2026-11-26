@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 350" fill="none">
+  <defs>
+    <linearGradient id="cap" x1="86" y1="35" x2="339" y2="122" gradientUnits="userSpaceOnUse"><stop stop-color="#f0d56a"/><stop offset=".18" stop-color="#fff6a2"/><stop offset=".73" stop-color="#fff99c"/><stop offset="1" stop-color="#d4b953"/></linearGradient>
+    <linearGradient id="glass" x1="89" y1="123" x2="332" y2="287" gradientUnits="userSpaceOnUse"><stop stop-color="#e8f3df" stop-opacity=".55"/><stop offset=".16" stop-color="#fff" stop-opacity=".92"/><stop offset=".27" stop-color="#89a653" stop-opacity=".9"/><stop offset=".5" stop-color="#9bbf52"/><stop offset=".79" stop-color="#91af46"/><stop offset="1" stop-color="#d8e6c3" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="side" x1="85" y1="0" x2="338" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".92"/><stop offset=".08" stop-color="#7e847b" stop-opacity=".35"/><stop offset=".15" stop-color="#fff" stop-opacity=".35"/><stop offset=".88" stop-color="#fff" stop-opacity=".16"/><stop offset=".96" stop-color="#5d625a" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="base" x1="113" y1="282" x2="312" y2="305" gradientUnits="userSpaceOnUse"><stop stop-color="#444"/><stop offset=".15" stop-color="#fff"/><stop offset=".5" stop-color="#8c8c82"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#252525"/></linearGradient>
+    <filter id="shadow" x="60" y="283" width="300" height="39" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <ellipse cx="210" cy="300" fill="#000" fill-opacity=".16" filter="url(#shadow)" rx="134" ry="11"/>
+  <path d="M88 29q0-7 8-8h228q8 1 8 8l4 83H84l4-83Z" fill="url(#cap)" stroke="#e9d97a" stroke-width="2"/>
+  <path d="m84 109 252 1-7 166q-1 16-17 19H108q-16-3-17-19l-7-167Z" fill="url(#glass)" stroke="#c4c8b7" stroke-width="4"/>
+  <path d="M91 119h238M91 264h238" stroke="#69704c" stroke-opacity=".55" stroke-width="4"/>
+  <path d="M95 119q-4 0-4 6v142q2 17 17 22m221-170q4 0 4 6v142q-2 17-17 22" stroke="url(#side)" stroke-width="11"/>
+  <rect x="112" y="134" width="196" height="122" rx="4" fill="#83a842" fill-opacity=".38"/>
+  <text x="210" y="184" fill="#302b30" font-family="Arial,sans-serif" font-size="36" font-weight="300" letter-spacing="1" text-anchor="middle">PRIME</text>
+  <text x="210" y="200" fill="#373b2d" font-family="Arial,sans-serif" font-size="7" letter-spacing="7" text-anchor="middle">SKIN CARE</text>
+  <text x="210" y="225" fill="#33332c" font-family="Arial,sans-serif" font-size="14" letter-spacing="1" text-anchor="middle">ACNEX</text>
+  <path d="M135 230h150" stroke="#37372e" stroke-width="1.5"/>
+  <text x="210" y="246" fill="#292a22" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Ultra-Hydrating Gel</text>
+  <path d="M112 284q0 11 13 12h171q13-1 13-12" stroke="url(#base)" stroke-width="8"/>
+  <path d="M85 110h250" stroke="#c2bd80" stroke-width="5"/>
+</svg>
