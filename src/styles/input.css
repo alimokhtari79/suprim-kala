@@ -2,15 +2,15 @@
 
 @font-face {
   font-family: 'IRANSans';
-  src: url('../assets/fonts/IRANSansXV.woff') format('woff');
+  src: url('/assets/fonts/IRANSansXV.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
-  font-variation-settings: 'rdot' 1;
 }
 
 html {
-  font-family: 'IRANSans';
+  font-family: 'IRANSans', sans-serif;
+  font-variation-settings: 'DOTS' 4;
 }
 
 :root {
