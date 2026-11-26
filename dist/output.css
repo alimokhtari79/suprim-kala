@@ -702,6 +702,10 @@
     width: 48px;
     height: 48px;
   }
+  .size-\[67px\] {
+    width: 67px;
+    height: 67px;
+  }
   .size-\[203\.57px\] {
     width: 203.57px;
     height: 203.57px;
@@ -1722,6 +1726,15 @@
   .text-\[0\.68rem\] {
     font-size: 0.68rem;
   }
+  .text-\[0\.875rem\] {
+    font-size: 0.875rem;
+  }
+  .text-\[0\.8125rem\] {
+    font-size: 0.8125rem;
+  }
+  .text-\[3\.5rem\] {
+    font-size: 3.5rem;
+  }
   .text-\[9px\] {
     font-size: 9px;
   }
@@ -1815,6 +1828,9 @@
   .tracking-widest {
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
+  }
+  .text-balance {
+    text-wrap: balance;
   }
   .text-ellipsis {
     text-overflow: ellipsis;
@@ -1920,6 +1936,12 @@
   }
   .text-\[\#ed1c45\] {
     color: #ed1c45;
+  }
+  .text-\[0\.8125\] {
+    color: 0.8125;
+  }
+  .text-\[3\.5\] {
+    color: 3.5;
   }
   .text-black {
     color: var(--color-black);
@@ -2581,6 +2603,9 @@
     .md\:mt-0 {
       margin-top: 0px;
     }
+    .md\:mt-1 {
+      margin-top: var(--spacing);
+    }
     .md\:mt-3 {
       margin-top: calc(var(--spacing) * 3);
     }
@@ -2738,6 +2763,10 @@
       width: 56px;
       height: 56px;
     }
+    .md\:size-\[62px\] {
+      width: 62px;
+      height: 62px;
+    }
     .md\:size-\[min\(74px\,100\%\)\] {
       width: min(74px, 100%);
       height: min(74px, 100%);
@@ -2751,6 +2780,9 @@
     }
     .md\:h-12 {
       height: calc(var(--spacing) * 12);
+    }
+    .md\:h-12\.5 {
+      height: calc(var(--spacing) * 12.5);
     }
     .md\:h-14 {
       height: calc(var(--spacing) * 14);
@@ -3180,6 +3212,9 @@
     .md\:text-\[0\.93rem\] {
       font-size: 0.93rem;
     }
+    .md\:text-\[0\.8125rem\] {
+      font-size: 0.8125rem;
+    }
     .md\:text-\[1\.18rem\] {
       font-size: 1.18rem;
     }
@@ -3236,6 +3271,9 @@
     .md\:font-medium {
       --tw-font-weight: var(--font-weight-medium);
       font-weight: var(--font-weight-medium);
+    }
+    .md\:text-balance {
+      text-wrap: balance;
     }
     .md\:blur-\[1px\] {
       --tw-blur: blur(1px);

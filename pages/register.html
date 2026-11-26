@@ -11,67 +11,65 @@
       <section
         class="mx-auto w-full max-w-[520px] pt-[100px] text-center md:flex md:w-1/2 md:max-w-none md:items-center md:justify-center md:pt-0"
       >
-        <div class="mx-auto w-full max-w-[288px] md:-translate-y-[38px]">
+        <div class="mx-auto flex w-full max-w-[288px] flex-col items-center md:-translate-y-[38px]">
           <img
-            class="mx-auto size-[48px] md:size-20"
+            class="mx-auto size-17.5 md:size-20"
             src="../assets/icons/main-logo.svg"
             alt="سوپریم کالا"
           />
-          <h1 class="mt-[24px] text-[15px] leading-6 font-semibold md:mt-[25px] md:text-[18px]">
-            تایید شماره موبایل
-          </h1>
-          <p
-            class="mt-[9px] text-[11px] leading-5 whitespace-nowrap text-[#6e6e6f] md:mt-[10px] md:text-[12px]"
-          >
+          <h1 class="mt-6 text-lg leading-6 font-semibold md:text-2xl">تایید شماره موبایل</h1>
+          <p class="text-primary mt-4 text-sm leading-5 whitespace-nowrap md:text-base">
             کد تایید ۵ رقمی به شماره
             <strong class="font-semibold text-[#24212a]">۰۹۱۹۳۰۸۷۲۰</strong> پیامک شد
           </p>
-          <a
-            class="text-[11px] leading-5 text-[#8450df] underline md:text-[12px]"
-            href="./login.html"
+          <a class="text-sm text-[#00AB7E] underline md:text-base" href="./login.html"
             >ویرایش شماره</a
           >
 
-          <form class="mt-[31px] md:mt-[30px]" data-otp-form>
-            <div class="flex justify-between gap-[6px]" dir="ltr" aria-label="کد تایید پنج رقمی">
+          <form class="mt-10" data-otp-form>
+            <div
+              class="flex justify-between gap-2 md:gap-3"
+              dir="ltr"
+              aria-label="کد تایید پنج رقمی"
+            >
               <input
-                class="otp-digit size-[44px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[49px]"
+                class="otp-digit size-[67px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[62px]"
                 aria-label="رقم اول"
                 inputmode="numeric"
                 maxlength="1"
                 autocomplete="one-time-code"
               />
               <input
-                class="otp-digit size-[44px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[49px]"
+                class="otp-digit size-[67px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[62px]"
                 aria-label="رقم دوم"
                 inputmode="numeric"
                 maxlength="1"
               />
               <input
-                class="otp-digit size-[44px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[49px]"
+                class="otp-digit size-[67px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[62px]"
                 aria-label="رقم سوم"
                 inputmode="numeric"
                 maxlength="1"
               />
               <input
-                class="otp-digit size-[44px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[49px]"
+                class="otp-digit size-[67px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[62px]"
                 aria-label="رقم چهارم"
                 inputmode="numeric"
                 maxlength="1"
               />
               <input
-                class="otp-digit size-[44px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[49px]"
+                class="otp-digit size-[67px] rounded-full border border-[#e4e2e6] text-center text-[14px] text-[#474647] outline-none focus:border-[#b7b2bc] md:size-[62px]"
                 aria-label="رقم پنجم"
                 inputmode="numeric"
                 maxlength="1"
               />
             </div>
             <div
-              class="mt-[22px] flex items-center justify-between text-[11px] text-[#6e6e6f] md:mt-[16px] md:text-[12px]"
+              class="mt-[22px] flex items-center justify-between text-balance text-[#6e6e6f] md:mt-5"
             >
-              <span><span class="text-[#8450df]" data-countdown>۱:۳۰</span> تا ارسال مجدد کد</span>
+              <span><span class="text-[#009B72]" data-countdown>۱:۳۰</span> تا ارسال مجدد کد</span>
               <button
-                class="hidden text-[#8450df] underline disabled:opacity-40"
+                class="hidden text-[#009B72] underline disabled:opacity-40"
                 type="button"
                 data-resend
                 disabled
@@ -80,16 +78,14 @@
               </button>
             </div>
             <button
-              class="mt-[35px] h-[38px] w-full rounded-full bg-[#0c0714] text-[12px] font-medium text-white transition-colors hover:bg-[#21182c] md:mt-[32px] md:h-[40px]"
+              class="mt-[35px] h-[38px] w-full rounded-full bg-[#0c0714] text-sm font-medium text-white transition-colors hover:bg-[#21182c] md:mt-[32px] md:h-12.5 md:text-base"
               type="submit"
             >
               <span class="md:hidden">ورود و دریافت کد</span
               ><span class="hidden md:inline">تایید و ادامه</span>
             </button>
           </form>
-          <a
-            class="mt-[29px] inline-block text-[12px] text-[#555158] md:mt-[31px]"
-            href="../index.html"
+          <a class="text-tertiary inline-block text-sm md:mt-10 md:text-base" href="../index.html"
             >برگشت به سایت</a
           >
         </div>
