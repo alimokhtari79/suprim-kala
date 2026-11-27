@@ -320,6 +320,10 @@ html {
 .product-check-box {
   display: none;
 }
+
+.js-favorite-btn.is-active img {
+  filter: brightness(0) saturate(100%) invert(16%) sepia(96%) saturate(6000%) hue-rotate(350deg);
+}
 .product-latin-label {
   margin-inline-end: auto;
   color: var(--tertiary);

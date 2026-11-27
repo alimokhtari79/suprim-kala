@@ -105,15 +105,14 @@ if (megaOverlay && megaPanel && desktopMegaTrigger) {
   const currentCategory = () =>
     menuCategories.find((category) => category.key === activeCategory) || menuCategories[1];
 
-  const createCategoryIcon = () =>
-    '<svg class="size-4 shrink-0 text-[#777777]" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m14.5 5.5 4 4M4 20l4.4-1 10.9-10.9a2.1 2.1 0 0 0-3-3L5.4 16z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>';
+  const createCategoryIcon = () => '<img src="/assets/icons/brush.svg" />';
 
   const renderCategoryLists = () => {
     desktopCategoryList.innerHTML = menuCategories
       .map(
         (category) => `
-          <button class="flex min-h-12 w-full items-center justify-between gap-2 rounded-xl px-3 text-right text-[13px] text-[#6E6E6F] transition-colors duration-200 hover:bg-white hover:text-[#00AB7E] focus-visible:ring-2 focus-visible:ring-[#00AB7E] ${category.key === activeCategory ? 'bg-white font-semibold text-primary shadow-[0_4px_16px_#0000000F]' : ''}" type="button" data-menu-category="${category.key}" aria-pressed="${category.key === activeCategory}">
-            <span>${category.desktopLabel}</span>${createCategoryIcon()}
+          <button class="flex min-h-12 w-full items-center gap-2 rounded-xl px-3 text-right text-[13px] text-[#6E6E6F] transition-colors duration-200 hover:bg-white hover:text-[#00AB7E] focus-visible:ring-2 focus-visible:ring-[#00AB7E] ${category.key === activeCategory ? 'bg-white font-semibold text-primary shadow-[0_4px_16px_#0000000F]' : ''}" type="button" data-menu-category="${category.key}" aria-pressed="${category.key === activeCategory}">
+            ${createCategoryIcon()}<span>${category.desktopLabel}</span>
           </button>`
       )
       .join('');
@@ -131,17 +130,17 @@ if (megaOverlay && megaPanel && desktopMegaTrigger) {
   const renderDesktopSubmenu = () => {
     const category = currentCategory();
     desktopSubmenu.innerHTML = `
-      <div class="mb-6 flex items-center gap-2 text-[13px] font-medium text-[#00AB7E]">
+      <div class="mb-6 flex items-center gap-2 text-lg font-normal text-[#00AB7E]">
         <span>همه محصولات ${category.mobileLabel}</span>
-        <svg class="size-4 rotate-180" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        <img src="/assets/icons/arrow-left-brand-rounded.svg" /> 
       </div>
       <div class="grid grid-cols-4 gap-x-5 gap-y-6">
         ${category.groups
           .map(
             (group) => `
               <section aria-label="${group.label}">
-                <h3 class="mb-3 text-[14px] font-semibold text-primary">${group.label}</h3>
-        <ul class="space-y-3 text-[13px] text-[#6E6E6F]">
+                <h3 class="mb-3.25 text-[14px] font-semibold text-primary">${group.label}</h3>
+        <ul class="space-y-4 text-[13px] text-[#6E6E6F]">
                   ${group.links.map((link) => `<li><a class="inline-block transition-colors duration-200 hover:text-[#00AB7E] focus-visible:text-[#00AB7E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AB7E]" href="/pages/all-product.html?category=${category.key}">${link}</a></li>`).join('')}
                 </ul>
               </section>`

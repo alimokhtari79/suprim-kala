@@ -7,6 +7,22 @@ const productGalleryMainImage = productGalleryElement?.querySelector(
   '[data-product-main-image] img'
 );
 
+document.querySelectorAll('.js-favorite-btn').forEach((button) => {
+  button.addEventListener('click', () => {
+    const isActive = button.classList.toggle('is-active');
+    const icon = button.querySelector('img');
+
+    icon.src = isActive ? '/assets/icons/heart-feiald.svg' : '/assets/icons/heart.svg';
+
+    button.setAttribute('aria-pressed', String(isActive));
+
+    button.setAttribute(
+      'aria-label',
+      isActive ? 'حذف از علاقه‌مندی‌ها' : 'افزودن به علاقه‌مندی‌ها'
+    );
+  });
+});
+
 const updateProductGallerySelection = (selectedThumbnail) => {
   productGalleryThumbnails.forEach((thumbnail) => {
     const selected = thumbnail === selectedThumbnail;

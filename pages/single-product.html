@@ -883,10 +883,11 @@
           >
             <button
               type="button"
-              aria-label="افزودن به علاقه‌مندی‌ها"
-              class="grid size-5.5 place-items-center md:size-8"
+              aria-label="حذف از علاقه‌مندی‌ها"
+              aria-pressed="true"
+              class="js-favorite-btn grid size-5.5 place-items-center md:size-8"
             >
-              <img src="/assets/icons/heart.svg" alt="" />
+              <img src="/assets/icons/heart.svg" alt="" class="size-7 object-contain" />
             </button>
             <button
               type="button"
@@ -1613,7 +1614,7 @@
       </section>
       <section
         id="reviews"
-        class="container-custom mb-15 grid max-md:px-5 md:mb-41 md:gap-8 lg:grid-cols-[274px_minmax(0,1fr)]"
+        class="container-custom mb-15 grid max-md:px-5 md:mb-41 md:gap-15 lg:grid-cols-[274px_minmax(0,1fr)]"
       >
         <aside class="">
           <div class="flex w-full justify-between">
@@ -1666,7 +1667,7 @@
         </aside>
         <div class="flex items-start overflow-x-auto max-md:gap-2 md:flex-col">
           <div
-            class="min-w-83.25 rounded-xl bg-[#e9eefa] p-4 md:mt-5 md:mb-8 md:w-full md:rounded-2xl md:p-5"
+            class="min-w-83.25 rounded-xl bg-[#e9eefa] p-4 md:mb-8 md:w-full md:rounded-2xl md:p-5"
           >
             <div class="flex items-center gap-2 md:gap-3">
               <span
@@ -1704,7 +1705,7 @@
             </div>
           </div>
           <div
-            class="mb-5 hidden w-full items-center justify-between border-t border-[#ddd] pt-8 text-sm md:flex"
+            class="mb-5 hidden w-full items-center justify-between border-t border-[#ddd] pt-8 text-sm md:mb-7 md:flex"
           >
             <div class="text-tertiary flex items-center md:gap-2">
               <div class="flex">
