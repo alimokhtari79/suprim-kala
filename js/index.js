@@ -1,18 +1,19 @@
 const bannerSliderElement = document.querySelector('.banner-swiper');
+const bannerPaginationElement = bannerSliderElement?.querySelector('.swiper-pagination');
 
-if (bannerSliderElement && window.Swiper) {
-  new window.Swiper(bannerSliderElement, {
+if (bannerSliderElement && bannerPaginationElement && window.Swiper && !bannerSliderElement.swiper) {
+  const bannerSwiper = new window.Swiper(bannerSliderElement, {
     loop: true,
     slidesPerView: 1,
     spaceBetween: 0,
     speed: 600,
-    autoHeight: false,
+    autoHeight: true,
     grabCursor: true,
     allowTouchMove: true,
     threshold: 5,
     breakpoints: {
       768: {
-        autoHeight: true,
+        spaceBetween: 8,
       },
     },
     autoplay: {
@@ -20,13 +21,29 @@ if (bannerSliderElement && window.Swiper) {
       disableOnInteraction: false,
     },
     pagination: {
-      el: bannerSliderElement.querySelector('.swiper-pagination'),
+      el: bannerPaginationElement,
       clickable: true,
-      bulletClass:
-        'swiper-pagination-bullet !mx-1 !h-1.5 !w-1.5 !rounded-full !bg-white !opacity-60',
-      bulletActiveClass:
-        'swiper-pagination-bullet-active !mx-1 !h-1.5 !w-1.5 !rounded-full !bg-white !opacity-100',
+      bulletElement: 'button',
+      bulletClass: 'swiper-pagination-bullet',
+      bulletActiveClass: 'swiper-pagination-bullet-active',
+      renderBullet: (index, className) =>
+        `<button class="${className}" type="button" aria-label="نمایش بنر ${index + 1}"></button>`,
     },
+  });
+
+  bannerSliderElement.addEventListener('click', (event) => {
+    if (!bannerSwiper.allowClick || event.target.closest('.swiper-pagination')) return;
+
+    const slideElement = event.target.closest('.swiper-slide');
+    const destination = slideElement?.dataset.href;
+    if (destination) window.location.assign(destination);
+  });
+
+  bannerSliderElement.querySelectorAll('img').forEach((image) => {
+    const updateBannerHeight = () => bannerSwiper.updateAutoHeight(0);
+
+    image.addEventListener('load', updateBannerHeight);
+    if (image.complete) updateBannerHeight();
   });
 }
 

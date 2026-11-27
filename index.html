@@ -10,22 +10,14 @@
   <body class="pb-[calc(96px+env(safe-area-inset-bottom))] lg:pb-0">
     <!-- Site header -->
     <!-- Shipping notice -->
-    <div class="flex h-10 items-center justify-center bg-[#00AB7E] px-3 text-white lg:h-12">
-      <div class="flex items-center gap-2 text-sm lg:gap-3 lg:text-base">
+    <div class="bg-main flex h-10 items-center justify-center text-white lg:h-12">
+      <div class="flex items-center gap-2 text-sm font-normal lg:gap-3 lg:text-base">
         <span>ارسال رایگان در خرید بالای <strong class="font-bold">۲ میلیون</strong> باشه</span>
-        <span
-          class="flex size-[23px] shrink-0 items-center justify-center rounded-full bg-white text-[#00AB7E] lg:size-[26px]"
+        <div
+          class="flex size-5 shrink-0 items-center justify-center rounded-full bg-white text-[#00AB7E] lg:size-5.75"
         >
-          <svg class="size-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path
-              d="M19 12H5m0 0 6-6m-6 6 6 6"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-          </svg>
-        </span>
+          <img src="/assets/icons/arrow-left-rounded-main.svg" alt="" />
+        </div>
       </div>
     </div>
 
@@ -33,31 +25,33 @@
     <header
       class="sticky top-0 z-50 h-21.25 bg-white shadow-[0_4px_16px_rgba(0,0,0,0.04),0_1px_4px_rgba(0,0,0,0.03)] md:border-b md:border-[#D8D7D8] lg:h-34"
     >
-      <div
-        class="container-custom mx-auto flex h-full items-center justify-between px-5 lg:gap-8 xl:px-0"
-      >
+      <div class="container-custom flex h-full items-center justify-between px-5 lg:gap-8 xl:px-0">
         <div class="flex">
           <a
-            class="flex w-40.25 shrink-0 items-center gap-1.5 lg:w-50 lg:gap-1.75"
+            class="flex w-40.25 shrink-0 items-center gap-2 lg:w-50 lg:gap-1.75"
             href="/"
             aria-label="سوپریم کالا"
           >
-            <img src="/assets/icons/main-logo.svg" alt="" />
+            <img class="size-9 md:size-[44.72px]" src="/assets/icons/main-logo.svg" alt="" />
             <span class="flex flex-col items-start gap-[1.33px] leading-tight">
-              <span class="text-[14px] font-bold text-black lg:text-[18px]">سوپریم کالا</span>
-              <span class="text-[11px] font-normal whitespace-nowrap text-[#777777] lg:text-[14px]">
+              <span class="text-[14px] font-bold text-black lg:text-[1.086875rem]"
+                >سوپریم کالا</span
+              >
+              <span
+                class="mt-[1.33px] text-[11px] font-normal whitespace-nowrap text-[#777777] lg:text-[0.931875rem]"
+              >
                 لوازم بهداشتی و آرایشی
               </span>
             </span>
           </a>
 
           <div
-            class="ms-10 hidden h-14 w-122.5 min-w-0 flex-1 items-center rounded-full bg-[#F5F5F5] px-4 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 lg:flex"
+            class="ms-10 hidden h-14 w-122.5 min-w-0 flex-1 cursor-pointer items-center rounded-full bg-[#F5F5F5] px-4 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 lg:flex"
             role="search"
             data-desktop-search-box
           >
             <button
-              class="flex min-w-0 flex-1 flex-row-reverse items-center text-right text-sm text-[#6E6E6F] focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
+              class="text-tertiary flex min-w-0 flex-1 cursor-pointer flex-row-reverse items-center text-right text-sm focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
               type="button"
               aria-label="باز کردن جستجو"
               aria-haspopup="dialog"
@@ -81,14 +75,35 @@
 
         <div class="hidden shrink-0 items-center gap-3 lg:flex">
           <a
-            class="flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border border-[#D8D7D8] text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
+            class="border-dark-150 flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
             href="#"
           >
-            <img src="/assets/icons/user-icon.svg" alt="" />
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12.1605 10.87C12.0605 10.86 11.9405 10.86 11.8305 10.87C9.45055 10.79 7.56055 8.84 7.56055 6.44C7.56055 3.99 9.54055 2 12.0005 2C14.4505 2 16.4405 3.99 16.4405 6.44C16.4305 8.84 14.5405 10.79 12.1605 10.87Z"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="currentColor"
+              />
+              <path
+                d="M7.1607 14.56C4.7407 16.18 4.7407 18.82 7.1607 20.43C9.9107 22.27 14.4207 22.27 17.1707 20.43C19.5907 18.81 19.5907 16.17 17.1707 14.56C14.4307 12.73 9.9207 12.73 7.1607 14.56Z"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="currentColor"
+              />
+            </svg>
             <span>حساب کاربری</span>
           </a>
           <a
-            class="relative flex size-13.5 items-center justify-center rounded-full border-[4px] border-[#00AB7E] bg-[#4FC6A4]"
+            class="relative flex size-13.5 items-center justify-center rounded-full border-[4px] border-[#00AB7E] bg-[#4FC6A4] transition-all duration-300 ease-out hover:scale-105 hover:bg-[#3DBE99] hover:shadow-[0_4px_14px_rgba(0,171,126,0.22)] active:scale-95"
             href="#"
             aria-label="سبد خرید"
           >
@@ -101,7 +116,7 @@
         </div>
 
         <button
-          class="flex size-11.25 shrink-0 items-center justify-center rounded-full bg-[#F7F7F7] text-[#6E6E6F] transition-[opacity,translate,scale] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-95 motion-reduce:duration-0 lg:hidden"
+          class="flex h-11.25 w-11 shrink-0 items-center justify-center rounded-full bg-[#F7F7F7] text-[#6E6E6F] transition-[opacity,translate,scale] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-95 motion-reduce:duration-0 lg:hidden"
           type="button"
           aria-label="جستجو"
           aria-haspopup="dialog"
@@ -109,58 +124,37 @@
           aria-expanded="false"
           data-search-trigger="mobile"
         >
-          <svg class="size-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="10.8" cy="10.8" r="7.2" stroke="currentColor" stroke-width="1.6" />
-            <path
-              d="m16.2 16.2 4.4 4.4"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-            />
-          </svg>
+          <img src="/assets/icons/search-gray-icon.svg" alt="" />
         </button>
       </div>
     </header>
 
     <!-- Desktop navigation row -->
     <nav
-      class="sticky top-[96px] z-40 hidden h-18 bg-[#F7F7F7] transition-all duration-300 ease-out max-xl:px-5 lg:top-[135px] lg:block"
+      class="sticky top-24 z-40 hidden h-18 bg-[#F7F7F7] transition-all duration-300 ease-out max-xl:px-5 lg:top-[135px] lg:block"
       aria-label="ناوبری اصلی"
       data-header-navigation
     >
       <div class="container-custom mx-auto flex h-full items-center justify-between">
-        <ul class="flex h-full items-center gap-8 text-[16px]">
-          <li class="h-full">
+        <ul class="text-primary-70 flex h-full items-center gap-8 text-[16px]">
+          <li class="relative h-full">
             <button
-              class="group group-aria-expanded:text-primary relative flex h-full items-center gap-3 text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E] focus-visible:ring-2 focus-visible:ring-[#00AB7E]"
+              class="group group-aria-expanded:text-primary hover:text-main focus-visible:ring-main relative flex h-full items-center transition-colors duration-200 focus-visible:ring-2"
               type="button"
               aria-haspopup="dialog"
               aria-expanded="false"
               aria-controls="category-mega-menu"
               data-desktop-mega-trigger
             >
-              <svg
-                class="size-6 text-black transition-colors group-hover:text-[#00AB7E] group-aria-expanded:text-[#00AB7E]"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                <rect x="1" y="1" width="10" height="10" rx="3" />
-                <rect x="13" y="1" width="10" height="10" rx="3" />
-                <rect x="1" y="13" width="10" height="10" rx="3" />
-                <rect x="13" y="13" width="10" height="10" rx="3" />
-              </svg>
-              <span>دسته‌بندی‌ها</span>
-              <span
-                class="pointer-events-none absolute -bottom-0.5 left-1/2 hidden -translate-x-1/2 text-[#00AB7E] group-aria-expanded:block"
-                aria-hidden="true"
-                >✦</span
-              >
+              <img src="/assets/icons/menu-square-black.svg" alt="" />
+              <span class="ms-2.5">دسته‌بندی‌ها</span>
+              <img class="ms-5" src="/assets/icons/star-brand.svg" alt="" />
             </button>
           </li>
-          <li class="h-full">
+
+          <li class="-ms-3 flex h-full">
             <a
-              class="relative flex h-full items-center pb-1 font-bold text-black transition-colors duration-200 hover:text-[#008D69]"
+              class="hover:text-primary relative flex h-full items-center pb-1 font-medium text-black transition-colors duration-200"
               href="/"
               aria-current="page"
             >
@@ -172,24 +166,36 @@
               />
             </a>
           </li>
-          <li>
-            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
-              >فروشگاه</a
+
+          <li class="flex h-full">
+            <a
+              class="hover:text-primary flex h-full items-center pb-1 text-[#000000B2] transition-colors duration-200"
+              href="#"
             >
+              فروشگاه
+            </a>
           </li>
-          <li>
-            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
-              >درباره ما</a
+
+          <li class="flex h-full">
+            <a
+              class="hover:text-primary flex h-full items-center pb-1 text-[#000000B2] transition-colors duration-200"
+              href="#"
             >
+              درباره ما
+            </a>
           </li>
-          <li>
-            <a class="text-[#000000B2] transition-colors duration-200 hover:text-[#00AB7E]" href="#"
-              >تماس باما</a
+
+          <li class="flex h-full">
+            <a
+              class="hover:text-primary flex h-full items-center pb-1 text-[#000000B2] transition-colors duration-200"
+              href="#"
             >
+              تماس باما
+            </a>
           </li>
         </ul>
         <a
-          class="flex h-12 items-center gap-2 rounded-full border border-[#E22C2C] px-4 text-[16px] font-medium text-[#E12929] transition-colors duration-200 hover:bg-[#E12929] hover:text-white"
+          class="flex h-12 w-52.75 items-center justify-center gap-3.25 rounded-full border border-[#E22C2C] text-[16px] font-medium text-[#E22C2C] transition-colors duration-200 hover:bg-[#E22C2C] hover:text-white"
           href="#"
         >
           <span class="flex size-9 items-center justify-center rounded-full text-white">
@@ -787,47 +793,47 @@
     <main>
       <!-- category story -->
       <section
-        class="container-custom flex items-start gap-1.5 overflow-x-auto px-5 pt-5 pb-7.5 sm:justify-between md:px-0 md:py-10"
+        class="container-custom flex items-start gap-1.5 overflow-x-auto px-5 pt-5 pb-7.5 md:justify-between md:px-0 md:py-10"
         id="categories"
       >
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 5.svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">دستگاه‌های زیبایی</span>
         </div>
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 3.svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">مراقبت پوست</span>
         </div>
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 4 (1).svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">پیشنهاد ویژه</span>
         </div>
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 4 (2).svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">دستگاه‌های زیبایی</span>
         </div>
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 3.svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">دستگاه‌های زیبایی</span>
         </div>
         <!-- category item -->
-        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-25">
-          <figure class="mb-2 h-15 w-15 md:h-20 md:w-20">
+        <div class="flex w-20 shrink-0 flex-col items-center justify-center text-center md:w-26">
+          <figure class="mb-2 size-15 md:size-20">
             <img class="object-cover" src="./assets/icons/Frame 5.svg" alt="" />
           </figure>
           <span class="text-primary text-xs font-medium md:text-base">دستگاه‌های زیبایی</span>
@@ -841,31 +847,40 @@
         <div class="swiper banner-swiper w-full">
           <div class="swiper-wrapper">
             <div class="swiper-slide">
-              <img
-                class="block h-auto w-full rounded-4xl md:h-110 md:object-fill"
-                src="/assets/images/main-banner-image.png"
-                width="2660"
-                height="880"
-                alt="سرم آبرسان و اکسیژن رسان پوست"
-              />
+              <picture class="block w-full">
+                <source
+                  media="(max-width: 767px)"
+                  srcset="/assets/images/main-banner-image-mobile.png"
+                />
+                <img
+                  class="block h-auto w-full rounded-4xl md:h-110 md:object-fill"
+                  src="/assets/images/main-banner-image.png"
+                  alt="سرم آبرسان و اکسیژن رسان پوست"
+                />
+              </picture>
             </div>
             <div class="swiper-slide">
-              <img
-                class="block h-auto w-full rounded-4xl md:h-110 md:object-cover"
-                src="/assets/images/main-banner-image.png"
-                width="2660"
-                height="880"
-                alt="دستگاه بخور سرد مدل تخم مرغی"
-              />
+              <picture class="block w-full">
+                <source media="(max-width: 767px)" srcset="/assets/images/banner-4-mobile.png" />
+                <img
+                  class="block h-auto w-full rounded-4xl md:h-110 md:object-cover"
+                  src="/assets/images/baner-4-desktop.png"
+                  alt="دستگاه بخور سرد مدل تخم مرغی"
+                />
+              </picture>
             </div>
             <div class="swiper-slide">
-              <img
-                class="block h-auto w-full rounded-4xl md:h-110 md:object-cover"
-                src="/assets/images/main-banner-image.png"
-                width="2660"
-                height="880"
-                alt="بهترین آبرسان صورت برای بانوان"
-              />
+              <picture class="block w-full">
+                <source
+                  media="(max-width: 767px)"
+                  srcset="/assets/images/banner-half-2-mobile.png"
+                />
+                <img
+                  class="block h-auto w-full rounded-4xl md:h-110 md:object-cover"
+                  src="/assets/images/banner-half-2-desktop.png"
+                  alt="بهترین آبرسان صورت برای بانوان"
+                />
+              </picture>
             </div>
           </div>
           <div
@@ -874,7 +889,7 @@
         </div>
       </section>
       <!-- Amazing Products -->
-      <section class="overflow-hidden py-10 md:pb-30" aria-label="محصولات شگفت‌انگیز">
+      <section class="overflow-hidden py-10 md:pt-0 md:pb-30" aria-label="محصولات شگفت‌انگیز">
         <div
           class="md:container-custom flex flex-col gap-3 md:flex-row md:items-center md:gap-5 md:px-5 xl:px-0"
         >
@@ -890,7 +905,7 @@
               </h2>
             </div>
             <a
-              class="flex h-9.25 shrink-0 items-center justify-center rounded-full bg-white px-5 text-sm font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:mt-auto md:h-11 md:h-12 md:px-7"
+              class="flex h-9.25 shrink-0 items-center justify-center rounded-full bg-white px-4 text-sm font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:mt-auto md:h-11 md:ps-5.75 md:pe-6"
               href="/pages/all-product.html"
             >
               مشاهده همه
@@ -900,11 +915,11 @@
           <div class="min-w-0 flex-1">
             <div class="flex items-center justify-between gap-4 px-5 md:px-0">
               <div
-                class="text-primary flex items-center gap-5 text-sm font-normal max-md:w-full max-md:justify-between md:text-base"
+                class="flex items-center gap-5 text-sm font-normal text-[#0D0818] max-md:w-full max-md:justify-between md:text-base"
               >
                 <span>زمان باقی‌مانده تا پایان تخفیف</span>
                 <span
-                  class="text-sm text-[#C40B0A] md:text-[1.18rem]"
+                  class="text-sm text-[#C40B0A] md:text-[1.1875rem]"
                   aria-label="۱۲ ساعت و ۲۹ دقیقه و ۴۵ ثانیه"
                 >
                   ۱۲:۲۹:۴۵
@@ -912,34 +927,22 @@
               </div>
               <div class="hidden items-center gap-3 md:flex" aria-label="کنترل اسلایدر محصولات">
                 <button
-                  class="amazing-products-prev border-dark-100 text-primary hover:bg-dark-50 flex size-12.5 items-center justify-center rounded-full border transition-colors"
+                  class="amazing-products-prev text-primary hover:bg-dark-50 flex size-12.5 items-center justify-center rounded-full border border-[#0D08181F] transition-colors"
                   type="button"
                   aria-label="محصول قبلی"
                 >
-                  <svg class="size-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="m9 18 6-6-6-6"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
+                  <img src="/assets/icons/arrow-left-01-round-black .svg" alt="" />
                 </button>
                 <button
-                  class="amazing-products-next border-dark-100 text-primary hover:bg-dark-50 flex size-12.5 items-center justify-center rounded-full border transition-colors"
+                  class="amazing-products-next text-primary hover:bg-dark-50 flex size-12.5 items-center justify-center rounded-full border border-[#0D08181F] transition-colors"
                   type="button"
                   aria-label="محصول بعدی"
                 >
-                  <svg class="size-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="m15 18-6-6 6-6"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
+                  <img
+                    class="rotate-180"
+                    src="/assets/icons/arrow-left-01-round-black .svg"
+                    alt=""
+                  />
                 </button>
               </div>
             </div>
@@ -952,7 +955,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -964,14 +967,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -981,14 +986,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1003,7 +1008,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1015,14 +1020,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -1032,14 +1039,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1054,7 +1061,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1066,14 +1073,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -1083,14 +1092,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1105,7 +1114,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1117,14 +1126,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -1134,14 +1145,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1156,7 +1167,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1168,14 +1179,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -1185,14 +1198,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1207,7 +1220,7 @@
                   <article
                     class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
                   >
-                    <figure class="aspect-square w-full shrink-0">
+                    <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                       <a href="/pages/single-product.html">
                         <img
                           class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1219,14 +1232,16 @@
                     <!-- product-card__vertical info -->
                     <div class="">
                       <h3
-                        class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                        class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                       >
                         کرم‌های مراقبت پوست
                       </h3>
                       <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                         <!-- sales product-cart__rating -->
-                        <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                        <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                        <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                        <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                          >۴.۵</span
+                        >
                       </div>
                       <!-- sales product-cart__price -->
                       <div class="pt-4">
@@ -1236,14 +1251,14 @@
                           <div
                             class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                           >
-                            <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                            <span class="text-xs font-semibold text-white">۲۸٪</span>
                           </div>
                           <del class="text-disabled text-xs font-normal line-through md:text-sm"
                             >۸۷۰٬۰۰۰ تومان</del
                           >
                         </div>
                         <!-- product-cart__price -->
-                        <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                        <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                           <span
                             class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                           >
@@ -1270,7 +1285,7 @@
           </div>
           <!-- Infinite brand logo slider -->
           <div
-            class="brand-infinite-slider swiper mt-8 overflow-hidden md:mt-8"
+            class="brand-infinite-slider swiper mt-5 overflow-hidden md:mt-6"
             dir="ltr"
             aria-label="برندهای فروشگاه"
           >
@@ -1323,7 +1338,7 @@
             </div>
           </div>
           <!-- best selling list -->
-          <div class="md:container-custom py-15 md:pt-30 md:pb-[80.5px]">
+          <div class="md:container-custom py-15 md:py-30">
             <!-- best selling list header -->
             <div class="flex items-end justify-between px-5 sm:items-center xl:px-0">
               <!-- title -->
@@ -1335,15 +1350,15 @@
                     alt="shopping bag"
                   />
                 </figure>
-                <h2 class="flex flex-col text-[20px] md:text-[28px]">
+                <h2 class="flex flex-col text-xl md:text-[1.75rem]">
                   <span class="text-primary font-normal">محصولات</span>
                   <span class="text-primary font-bold">پرفروش</span>
                 </h2>
               </div>
               <!-- view all -->
               <a
-                class="border-dark-150 flex h-11 cursor-pointer items-center justify-center rounded-[50px] border px-6 text-[14px] leading-[100%] font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:h-14 md:px-8 md:py-4 md:text-base"
-                href="#"
+                class="border-dark-150 flex h-11 cursor-pointer items-center justify-center rounded-full border px-6 text-sm font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:h-14 md:px-8 md:text-base"
+                href="/pages/all-product.html"
               >
                 مشاهده همه
               </a>
@@ -1357,7 +1372,7 @@
               <article
                 class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
               >
-                <figure class="aspect-square w-full shrink-0">
+                <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                   <a href="/pages/single-product.html">
                     <img
                       class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1369,14 +1384,16 @@
                 <!-- product-card__vertical info -->
                 <div class="">
                   <h3
-                    class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                    class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                   >
                     کرم‌های مراقبت پوست
                   </h3>
                   <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                     <!-- sales product-cart__rating -->
-                    <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                    <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                    <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                    <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                      >۴.۵</span
+                    >
                   </div>
                   <!-- sales product-cart__price -->
                   <div class="pt-4">
@@ -1386,14 +1403,14 @@
                       <div
                         class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                       >
-                        <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                        <span class="text-xs font-semibold text-white">۲۸٪</span>
                       </div>
                       <del class="text-disabled text-xs font-normal line-through md:text-sm"
                         >۸۷۰٬۰۰۰ تومان</del
                       >
                     </div>
                     <!-- product-cart__price -->
-                    <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                       <span
                         class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                       >
@@ -1406,7 +1423,7 @@
               <article
                 class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
               >
-                <figure class="aspect-square w-full shrink-0">
+                <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                   <a href="/pages/single-product.html">
                     <img
                       class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1418,14 +1435,16 @@
                 <!-- product-card__vertical info -->
                 <div class="">
                   <h3
-                    class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                    class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                   >
                     کرم‌های مراقبت پوست
                   </h3>
                   <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                     <!-- sales product-cart__rating -->
-                    <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                    <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                    <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                    <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                      >۴.۵</span
+                    >
                   </div>
                   <!-- sales product-cart__price -->
                   <div class="pt-4">
@@ -1435,14 +1454,14 @@
                       <div
                         class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                       >
-                        <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                        <span class="text-xs font-semibold text-white">۲۸٪</span>
                       </div>
                       <del class="text-disabled text-xs font-normal line-through md:text-sm"
                         >۸۷۰٬۰۰۰ تومان</del
                       >
                     </div>
                     <!-- product-cart__price -->
-                    <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                       <span
                         class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                       >
@@ -1455,7 +1474,7 @@
               <article
                 class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
               >
-                <figure class="aspect-square w-full shrink-0">
+                <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                   <a href="/pages/single-product.html">
                     <img
                       class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1467,14 +1486,16 @@
                 <!-- product-card__vertical info -->
                 <div class="">
                   <h3
-                    class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                    class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                   >
                     کرم‌های مراقبت پوست
                   </h3>
                   <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                     <!-- sales product-cart__rating -->
-                    <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                    <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                    <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                    <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                      >۴.۵</span
+                    >
                   </div>
                   <!-- sales product-cart__price -->
                   <div class="pt-4">
@@ -1484,14 +1505,14 @@
                       <div
                         class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                       >
-                        <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                        <span class="text-xs font-semibold text-white">۲۸٪</span>
                       </div>
                       <del class="text-disabled text-xs font-normal line-through md:text-sm"
                         >۸۷۰٬۰۰۰ تومان</del
                       >
                     </div>
                     <!-- product-cart__price -->
-                    <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                       <span
                         class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                       >
@@ -1504,7 +1525,7 @@
               <article
                 class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
               >
-                <figure class="aspect-square w-full shrink-0">
+                <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                   <a href="/pages/single-product.html">
                     <img
                       class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1516,14 +1537,16 @@
                 <!-- product-card__vertical info -->
                 <div class="">
                   <h3
-                    class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                    class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                   >
                     کرم‌های مراقبت پوست
                   </h3>
                   <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                     <!-- sales product-cart__rating -->
-                    <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                    <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                    <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                    <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                      >۴.۵</span
+                    >
                   </div>
                   <!-- sales product-cart__price -->
                   <div class="pt-4">
@@ -1533,14 +1556,14 @@
                       <div
                         class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                       >
-                        <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                        <span class="text-xs font-semibold text-white">۲۸٪</span>
                       </div>
                       <del class="text-disabled text-xs font-normal line-through md:text-sm"
                         >۸۷۰٬۰۰۰ تومان</del
                       >
                     </div>
                     <!-- product-cart__price -->
-                    <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                       <span
                         class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                       >
@@ -1553,7 +1576,7 @@
               <article
                 class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
               >
-                <figure class="aspect-square w-full shrink-0">
+                <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                   <a href="/pages/single-product.html">
                     <img
                       class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1565,14 +1588,16 @@
                 <!-- product-card__vertical info -->
                 <div class="">
                   <h3
-                    class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                    class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                   >
                     کرم‌های مراقبت پوست
                   </h3>
                   <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                     <!-- sales product-cart__rating -->
-                    <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                    <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                    <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                    <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]"
+                      >۴.۵</span
+                    >
                   </div>
                   <!-- sales product-cart__price -->
                   <div class="pt-4">
@@ -1582,14 +1607,14 @@
                       <div
                         class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                       >
-                        <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                        <span class="text-xs font-semibold text-white">۲۸٪</span>
                       </div>
                       <del class="text-disabled text-xs font-normal line-through md:text-sm"
                         >۸۷۰٬۰۰۰ تومان</del
                       >
                     </div>
                     <!-- product-cart__price -->
-                    <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                    <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                       <span
                         class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                       >
@@ -1644,14 +1669,15 @@
               <figure class="size-11.25 md:size-15">
                 <img class="size-full" src="./assets/icons/Frame 47.svg" alt="shopping bag" />
               </figure>
-              <h2 class="flex flex-col text-[20px] md:text-[28px]">
+              <h2 class="flex flex-col text-xl md:text-[2rem]">
                 <span class="text-primary font-normal">محصولات</span>
                 <span class="text-primary font-bold"> جدید</span>
               </h2>
             </div>
             <!-- view all -->
             <a
-              class="border-dark-150 flex h-11 cursor-pointer items-center justify-center rounded-[50px] border px-6 text-[14px] leading-[100%] font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:h-14 md:px-8 md:py-4 md:text-base"
+              class="border-dark-150 flex h-11 cursor-pointer items-center justify-center rounded-full border px-6 text-sm font-semibold text-black transition-all duration-300 ease-in-out hover:border-black hover:bg-black hover:text-white md:h-14 md:px-8 md:text-base"
+              href="/pages/all-product.html"
             >
               مشاهده همه
             </a>
@@ -1661,7 +1687,7 @@
             <article
               class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
             >
-              <figure class="aspect-square w-full shrink-0">
+              <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                 <a href="/pages/single-product.html">
                   <img
                     class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1673,14 +1699,14 @@
               <!-- product-card__vertical info -->
               <div class="">
                 <h3
-                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                 >
                   کرم‌های مراقبت پوست
                 </h3>
                 <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                   <!-- sales product-cart__rating -->
-                  <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                  <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                  <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]">۴.۵</span>
                 </div>
                 <!-- sales product-cart__price -->
                 <div class="pt-4">
@@ -1690,14 +1716,14 @@
                     <div
                       class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                     >
-                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                      <span class="text-xs font-semibold text-white">۲۸٪</span>
                     </div>
                     <del class="text-disabled text-xs font-normal line-through md:text-sm"
                       >۸۷۰٬۰۰۰ تومان</del
                     >
                   </div>
                   <!-- product-cart__price -->
-                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                  <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                     <span
                       class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                     >
@@ -1710,7 +1736,7 @@
             <article
               class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
             >
-              <figure class="aspect-square w-full shrink-0">
+              <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                 <a href="/pages/single-product.html">
                   <img
                     class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1722,14 +1748,14 @@
               <!-- product-card__vertical info -->
               <div class="">
                 <h3
-                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                 >
                   کرم‌های مراقبت پوست
                 </h3>
                 <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                   <!-- sales product-cart__rating -->
-                  <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                  <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                  <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]">۴.۵</span>
                 </div>
                 <!-- sales product-cart__price -->
                 <div class="pt-4">
@@ -1739,14 +1765,14 @@
                     <div
                       class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                     >
-                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                      <span class="text-xs font-semibold text-white">۲۸٪</span>
                     </div>
                     <del class="text-disabled text-xs font-normal line-through md:text-sm"
                       >۸۷۰٬۰۰۰ تومان</del
                     >
                   </div>
                   <!-- product-cart__price -->
-                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                  <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                     <span
                       class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                     >
@@ -1759,7 +1785,7 @@
             <article
               class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
             >
-              <figure class="aspect-square w-full shrink-0">
+              <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                 <a href="/pages/single-product.html">
                   <img
                     class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1771,14 +1797,14 @@
               <!-- product-card__vertical info -->
               <div class="">
                 <h3
-                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                 >
                   کرم‌های مراقبت پوست
                 </h3>
                 <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                   <!-- sales product-cart__rating -->
-                  <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                  <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                  <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]">۴.۵</span>
                 </div>
                 <!-- sales product-cart__price -->
                 <div class="pt-4">
@@ -1788,14 +1814,14 @@
                     <div
                       class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                     >
-                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                      <span class="text-xs font-semibold text-white">۲۸٪</span>
                     </div>
                     <del class="text-disabled text-xs font-normal line-through md:text-sm"
                       >۸۷۰٬۰۰۰ تومان</del
                     >
                   </div>
                   <!-- product-cart__price -->
-                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                  <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                     <span
                       class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                     >
@@ -1808,7 +1834,7 @@
             <article
               class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
             >
-              <figure class="aspect-square w-full shrink-0">
+              <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                 <a href="/pages/single-product.html">
                   <img
                     class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1820,14 +1846,14 @@
               <!-- product-card__vertical info -->
               <div class="">
                 <h3
-                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                 >
                   کرم‌های مراقبت پوست
                 </h3>
                 <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                   <!-- sales product-cart__rating -->
-                  <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                  <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                  <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]">۴.۵</span>
                 </div>
                 <!-- sales product-cart__price -->
                 <div class="pt-4">
@@ -1837,14 +1863,14 @@
                     <div
                       class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                     >
-                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                      <span class="text-xs font-semibold text-white">۲۸٪</span>
                     </div>
                     <del class="text-disabled text-xs font-normal line-through md:text-sm"
                       >۸۷۰٬۰۰۰ تومان</del
                     >
                   </div>
                   <!-- product-cart__price -->
-                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                  <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                     <span
                       class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                     >
@@ -1857,7 +1883,7 @@
             <article
               class="group w-52.5 shrink-0 rounded-2xl border border-[#0000000A] bg-white p-4 shadow-[0px_6px_40px_-6px_#0000000A] transition-all duration-300 md:w-64"
             >
-              <figure class="aspect-square w-full shrink-0">
+              <figure class="aspect-square size-44.5 shrink-0 md:size-56">
                 <a href="/pages/single-product.html">
                   <img
                     class="object-contain transition-transform duration-500 group-hover:scale-105"
@@ -1869,14 +1895,14 @@
               <!-- product-card__vertical info -->
               <div class="">
                 <h3
-                  class="line-clamp-1 pt-4 text-[14px] leading-[100%] font-semibold text-black md:text-base"
+                  class="line-clamp-1 pt-4 text-sm leading-[100%] font-semibold text-black md:text-base"
                 >
                   کرم‌های مراقبت پوست
                 </h3>
                 <div class="flex items-center gap-1 pt-1.5 md:pt-1.75">
                   <!-- sales product-cart__rating -->
-                  <img class="md:size-4.5" src="./assets/icons/Star.svg" alt="" />
-                  <span class="text-tertiary text-xs font-normal md:text-[13px]">۴.۵</span>
+                  <img class="size-4 md:size-4.5" src="./assets/icons/Star.svg" alt="" />
+                  <span class="text-xs font-normal text-[#00000099] md:text-[0.8125rem]">۴.۵</span>
                 </div>
                 <!-- sales product-cart__price -->
                 <div class="pt-4">
@@ -1886,14 +1912,14 @@
                     <div
                       class="flex h-4.25 items-center justify-center rounded-full bg-[#E12929] px-1.5"
                     >
-                      <span class="text-[12px] font-semibold text-white">۲۸٪</span>
+                      <span class="text-xs font-semibold text-white">۲۸٪</span>
                     </div>
                     <del class="text-disabled text-xs font-normal line-through md:text-sm"
                       >۸۷۰٬۰۰۰ تومان</del
                     >
                   </div>
                   <!-- product-cart__price -->
-                  <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                  <div class="mt-0.5 flex gap-1 text-sm md:text-base">
                     <span
                       class="after:text-secondary font-semibold text-[#00AB7E] after:font-normal after:content-['تومان']"
                     >
@@ -1920,7 +1946,7 @@
               <img class="size-full" src="./assets/icons/expert-icon.svg" alt="sales-icon" />
             </figure>
 
-            <h2 class="flex flex-col text-[20px] md:text-[24px]">
+            <h2 class="flex flex-col text-xl md:text-2xl">
               <span class="text-primary font-normal">محصولات</span>
               <span class="text-primary font-bold">پیشنهادی متخصصان</span>
             </h2>
@@ -1930,7 +1956,7 @@
           <div class="grid grid-cols-2">
             <!-- product 1 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -1951,7 +1977,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -1968,7 +1994,7 @@
 
             <!-- product 2 -->
             <article
-              class="group flex min-w-0 flex-col items-center pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -1989,7 +2015,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -1998,7 +2024,7 @@
 
             <!-- product 3 -->
             <article
-              class="group flex min-w-0 flex-col items-center pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2019,7 +2045,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2028,7 +2054,7 @@
 
             <!-- product 4 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2049,7 +2075,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2063,7 +2089,7 @@
 
           <!-- all products -->
           <a
-            class="bg-primary mt-0 flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98]"
+            class="bg-primary flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98] md:mt-1"
             href="/pages/all-product.html"
           >
             مشاهده همه
@@ -2078,7 +2104,7 @@
               <img class="size-full" src="./assets/icons/expert-icon.svg" alt="sales-icon" />
             </figure>
 
-            <h2 class="flex flex-col text-[20px] md:text-[24px]">
+            <h2 class="flex flex-col text-xl md:text-2xl">
               <span class="text-primary font-normal">محصولات</span>
               <span class="text-primary font-bold">پیشنهادی متخصصان</span>
             </h2>
@@ -2088,7 +2114,7 @@
           <div class="grid grid-cols-2">
             <!-- product 1 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2109,7 +2135,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2126,7 +2152,7 @@
 
             <!-- product 2 -->
             <article
-              class="group flex min-w-0 flex-col items-center pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2147,7 +2173,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2156,7 +2182,7 @@
 
             <!-- product 3 -->
             <article
-              class="group flex min-w-0 flex-col items-center pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2177,7 +2203,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2186,7 +2212,7 @@
 
             <!-- product 4 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2207,7 +2233,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2221,7 +2247,7 @@
 
           <!-- all products -->
           <a
-            class="bg-primary mt-0 flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98]"
+            class="bg-primary flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98] md:mt-1"
             href="/pages/all-product.html"
           >
             مشاهده همه
@@ -2236,7 +2262,7 @@
               <img class="size-full" src="./assets/icons/expert-icon.svg" alt="sales-icon" />
             </figure>
 
-            <h2 class="flex flex-col text-[20px] md:text-[24px]">
+            <h2 class="flex flex-col text-xl md:text-2xl">
               <span class="text-primary font-normal">محصولات</span>
               <span class="text-primary font-bold">پیشنهادی متخصصان</span>
             </h2>
@@ -2246,7 +2272,7 @@
           <div class="grid grid-cols-2">
             <!-- product 1 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2267,7 +2293,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2284,7 +2310,7 @@
 
             <!-- product 2 -->
             <article
-              class="group flex min-w-0 flex-col items-center pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2305,7 +2331,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2314,7 +2340,7 @@
 
             <!-- product 3 -->
             <article
-              class="group flex min-w-0 flex-col items-center pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5"
+              class="group flex min-w-0 flex-col items-center gap-2.5 pt-5 pb-5 pl-5.25 transition-all duration-300 hover:-translate-y-0.5 md:pl-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2335,7 +2361,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2344,7 +2370,7 @@
 
             <!-- product 4 -->
             <article
-              class="group relative flex min-w-0 flex-col items-center pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5"
+              class="group relative flex min-w-0 flex-col items-center gap-2.5 pt-5 pr-5.25 pb-5 transition-all duration-300 hover:-translate-y-0.5 md:pr-6.25"
             >
               <figure class="h-31.75 w-full">
                 <a
@@ -2365,7 +2391,7 @@
                   کرم پودر گابرینی شماره ۱۰۱ حجم ۴۰ میلی لیتر
                 </h3>
 
-                <div class="mt-0.5 flex gap-1 text-[14px] md:text-base">
+                <div class="mt-3 flex gap-1 text-sm md:text-base">
                   <span class="font-semibold text-[#00AB7E]">۱۲۸٬۰۰۰</span>
                   <span class="text-secondary font-normal">تومان</span>
                 </div>
@@ -2379,7 +2405,7 @@
 
           <!-- all products -->
           <a
-            class="bg-primary mt-0 flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98]"
+            class="bg-primary flex w-full items-center justify-center rounded-[50px] py-3.25 text-base font-semibold text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_3px_10px_#12111315] active:scale-[0.98] md:mt-1"
             href="/pages/all-product.html"
           >
             مشاهده همه
@@ -2402,10 +2428,10 @@
             <!-- info -->
             <div class="flex px-3 pt-4 max-md:flex-col md:items-center">
               <img class="size-7.5 md:size-11.25" src="/assets/icons/routien-icon.svg" alt="" />
-              <div class="flex flex-1 items-center justify-between md:ms-2">
+              <div class="flex flex-1 items-center gap-2 md:ms-2">
                 <div class="flex flex-col max-sm:mt-2">
-                  <span class="pb-1 text-sm text-[#26333A] md:text-lg">پوست نرمال</span>
-                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.81rem]">
+                  <span class="text-primary pb-1 text-sm font-semibold md:text-lg">پوست نرمال</span>
+                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.8125rem]">
                     حفظ سلامت و تعادل طبیعی پوست
                   </span>
                 </div>
@@ -2416,20 +2442,20 @@
                 />
               </div>
             </div>
-            <hr class="text-tertiary mx-3 my-3 md:my-5" />
+            <hr class="text-dark-150 mx-3 my-3 md:my-5" />
             <div class="flex flex-wrap gap-1 px-3 pb-3 md:gap-1.5 md:pb-4">
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 آبرسانی ناحیه خشک
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 کنترل چربی ناحیهT
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 متعادل‌سازی چربی و رطوبت
               </div>
@@ -2445,10 +2471,10 @@
             <!-- info -->
             <div class="flex px-3 pt-4 max-md:flex-col md:items-center">
               <img class="size-7.5 md:size-11.25" src="/assets/icons/routien-icon.svg" alt="" />
-              <div class="flex flex-1 items-center justify-between md:ms-2">
+              <div class="flex flex-1 items-center gap-2 md:ms-2">
                 <div class="flex flex-col max-sm:mt-2">
-                  <span class="pb-1 text-sm text-[#26333A] md:text-lg">پوست نرمال</span>
-                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.81rem]">
+                  <span class="text-primary pb-1 text-sm font-semibold md:text-lg">پوست نرمال</span>
+                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.8125rem]">
                     حفظ سلامت و تعادل طبیعی پوست
                   </span>
                 </div>
@@ -2459,20 +2485,20 @@
                 />
               </div>
             </div>
-            <hr class="text-tertiary mx-3 my-3 md:my-5" />
+            <hr class="text-dark-150 mx-3 my-3 md:my-5" />
             <div class="flex flex-wrap gap-1 px-3 pb-3 md:gap-1.5 md:pb-4">
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 آبرسانی ناحیه خشک
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 کنترل چربی ناحیهT
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 متعادل‌سازی چربی و رطوبت
               </div>
@@ -2488,10 +2514,10 @@
             <!-- info -->
             <div class="flex px-3 pt-4 max-md:flex-col md:items-center">
               <img class="size-7.5 md:size-11.25" src="/assets/icons/routien-icon.svg" alt="" />
-              <div class="flex flex-1 items-center justify-between md:ms-2">
+              <div class="flex flex-1 items-center gap-2 md:ms-2">
                 <div class="flex flex-col max-sm:mt-2">
-                  <span class="pb-1 text-sm text-[#26333A] md:text-lg">پوست نرمال</span>
-                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.81rem]">
+                  <span class="text-primary pb-1 text-sm font-semibold md:text-lg">پوست نرمال</span>
+                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.8125rem]">
                     حفظ سلامت و تعادل طبیعی پوست
                   </span>
                 </div>
@@ -2502,20 +2528,20 @@
                 />
               </div>
             </div>
-            <hr class="text-tertiary mx-3 my-3 md:my-5" />
+            <hr class="text-dark-150 mx-3 my-3 md:my-5" />
             <div class="flex flex-wrap gap-1 px-3 pb-3 md:gap-1.5 md:pb-4">
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 آبرسانی ناحیه خشک
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 کنترل چربی ناحیهT
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 متعادل‌سازی چربی و رطوبت
               </div>
@@ -2531,10 +2557,10 @@
             <!-- info -->
             <div class="flex px-3 pt-4 max-md:flex-col md:items-center">
               <img class="size-7.5 md:size-11.25" src="/assets/icons/routien-icon.svg" alt="" />
-              <div class="flex flex-1 items-center justify-between md:ms-2">
+              <div class="flex flex-1 items-center gap-2 md:ms-2">
                 <div class="flex flex-col max-sm:mt-2">
-                  <span class="pb-1 text-sm text-[#26333A] md:text-lg">پوست نرمال</span>
-                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.81rem]">
+                  <span class="text-primary pb-1 text-sm font-semibold md:text-lg">پوست نرمال</span>
+                  <span class="line-clamp-1 text-xs text-[#26333ACC] md:text-[0.8125rem]">
                     حفظ سلامت و تعادل طبیعی پوست
                   </span>
                 </div>
@@ -2545,20 +2571,20 @@
                 />
               </div>
             </div>
-            <hr class="text-tertiary mx-3 my-3 md:my-5" />
+            <hr class="text-dark-150 mx-3 my-3 md:my-5" />
             <div class="flex flex-wrap gap-1 px-3 pb-3 md:gap-1.5 md:pb-4">
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 آبرسانی ناحیه خشک
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 کنترل چربی ناحیهT
               </div>
               <div
-                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.68rem] text-[#0D081880] md:text-[0.81rem]"
+                class="rounded-full border border-white bg-[#F5F5F5] px-2 pt-0.5 pb-px text-[0.6875rem] text-[#0D081880] md:text-[0.8125rem]"
               >
                 متعادل‌سازی چربی و رطوبت
               </div>
@@ -2567,146 +2593,148 @@
         </div>
       </section>
       <!-- blog and customer-comments -->
-      <section class="bg-[#F7F7F7] pt-10 pb-15 md:pt-30 md:pb-20">
-        <div class="container-custom px-5 xl:px-0">
-          <!-- title -->
-          <div class="flex items-end justify-between">
-            <h2 class="flex flex-col text-[20px] md:text-[32px]">
-              <span class="text-primary font-normal">راهنمای تخصصی</span>
-              <span class="text-primary font-bold">مراقبت و زیبایی</span>
-            </h2>
-            <a
-              class="bg-primary mt-0 flex items-center justify-center rounded-[50px] px-6 py-[11.5px] text-[14px] font-semibold text-white md:px-8 md:py-4 md:text-base"
-              href="#"
-            >
-              مشاهده همه
-            </a>
+      <div class="max-sm:bg-white">
+        <section class="bg-[#F7F7F7] pt-10 max-sm:rounded-t-[20px] md:pt-30 md:pb-20">
+          <div class="container-custom px-5 xl:px-0">
+            <!-- title -->
+            <div class="flex items-end justify-between">
+              <h2 class="flex flex-col text-xl md:text-[2rem]">
+                <span class="text-primary font-normal">راهنمای تخصصی</span>
+                <span class="text-primary font-bold">مراقبت و زیبایی</span>
+              </h2>
+              <a
+                class="bg-primary mt-0 flex items-center justify-center rounded-full px-6 py-[11.5px] text-sm font-semibold text-white md:px-8 md:py-4 md:text-base"
+                href="#"
+              >
+                مشاهده همه
+              </a>
+            </div>
+            <!-- blog list -->
+            <div class="grid grid-cols-2 gap-[11.5px] pt-7 pb-15 md:gap-3 md:pb-30 lg:grid-cols-4">
+              <!-- blog item -->
+              <article class="overflow-hidden rounded-xl bg-white md:rounded-[20px]">
+                <figure class="relative h-31.75 md:h-[240.59px]">
+                  <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
+                  <a href="#">
+                    <span
+                      class="text-secondary absolute top-1.5 right-[6.5px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:top-[14.64px] md:right-[12.75px] md:px-3 md:py-0.5 md:text-[14px]"
+                      >وبلاگ</span
+                    >
+                  </a>
+                </figure>
+
+                <div class="p-3 md:p-5">
+                  <a href="#">
+                    <h3
+                      class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
+                    >
+                      راهنمای تخصصی مراقبت پوست
+                    </h3>
+                  </a>
+
+                  <div
+                    class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
+                  >
+                    <img class="size-5 md:size-6" src="/assets/icons/calender-icon.svg" alt="" />
+                    <span>۲۱ آذر ۱۴۰۰</span>
+                  </div>
+                </div>
+              </article>
+              <!-- blog item -->
+              <article class="overflow-hidden rounded-xl bg-white md:rounded-[20px]">
+                <figure class="relative h-31.75 md:h-[240.59px]">
+                  <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
+                  <a href="#">
+                    <span
+                      class="text-secondary absolute top-1.5 right-[6.5px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:top-[14.64px] md:right-[12.75px] md:px-3 md:py-0.5 md:text-[14px]"
+                      >وبلاگ</span
+                    >
+                  </a>
+                </figure>
+
+                <div class="p-3 md:p-5">
+                  <a href="#">
+                    <h3
+                      class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
+                    >
+                      راهنمای تخصصی مراقبت پوست
+                    </h3>
+                  </a>
+
+                  <div
+                    class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
+                  >
+                    <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
+                    <span>۲۱ آذر ۱۴۰۰</span>
+                  </div>
+                </div>
+              </article>
+              <!-- blog item -->
+              <article class="overflow-hidden rounded-xl bg-white md:rounded-[20px]">
+                <figure class="relative h-31.75 md:h-[240.59px]">
+                  <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
+                  <a href="#">
+                    <span
+                      class="text-secondary absolute top-1.5 right-[6.5px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:top-[14.64px] md:right-[12.75px] md:px-3 md:py-0.5 md:text-[14px]"
+                      >وبلاگ</span
+                    >
+                  </a>
+                </figure>
+
+                <div class="p-3 md:p-5">
+                  <a href="#">
+                    <h3
+                      class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
+                    >
+                      راهنمای تخصصی مراقبت پوست
+                    </h3>
+                  </a>
+
+                  <div
+                    class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
+                  >
+                    <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
+                    <span>۲۱ آذر ۱۴۰۰</span>
+                  </div>
+                </div>
+              </article>
+              <!-- blog item -->
+              <article class="overflow-hidden rounded-xl bg-white md:rounded-[20px]">
+                <figure class="relative h-31.75 md:h-[240.59px]">
+                  <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
+                  <a href="#">
+                    <span
+                      class="text-secondary absolute top-1.5 right-[6.5px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:top-[14.64px] md:right-[12.75px] md:px-3 md:py-0.5 md:text-[14px]"
+                      >وبلاگ</span
+                    >
+                  </a>
+                </figure>
+
+                <div class="p-3 md:p-5">
+                  <a href="#">
+                    <h3
+                      class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
+                    >
+                      راهنمای تخصصی مراقبت پوست
+                    </h3>
+                  </a>
+
+                  <div
+                    class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
+                  >
+                    <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
+                    <span>۲۱ آذر ۱۴۰۰</span>
+                  </div>
+                </div>
+              </article>
+            </div>
           </div>
-          <!-- blog list -->
-          <div class="grid grid-cols-2 gap-[11.5px] pt-7 pb-15 md:gap-3 md:pb-30 lg:grid-cols-4">
-            <!-- blog item -->
-            <article class="overflow-hidden rounded-[20px] bg-white">
-              <figure class="relative h-42.5 md:h-[240.59px]">
-                <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
-                <a href="#">
-                  <span
-                    class="text-secondary absolute top-[14.64px] right-[12.75px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:px-3 md:py-0.5 md:text-[14px]"
-                    >وبلاگ</span
-                  >
-                </a>
-              </figure>
-
-              <div class="p-3 md:p-5">
-                <a href="#">
-                  <h3
-                    class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
-                  >
-                    راهنمای تخصصی مراقبت پوست
-                  </h3>
-                </a>
-
-                <div
-                  class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
-                >
-                  <img class="size-5 md:size-6" src="/assets/icons/calender-icon.svg" alt="" />
-                  <span>۲۱ آذر ۱۴۰۰</span>
-                </div>
-              </div>
-            </article>
-            <!-- blog item -->
-            <article class="overflow-hidden rounded-[20px] bg-white">
-              <figure class="relative h-42.5 md:h-[240.59px]">
-                <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
-                <a href="#">
-                  <span
-                    class="text-secondary absolute top-[14.64px] right-[12.75px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:px-3 md:py-0.5 md:text-[14px]"
-                    >وبلاگ</span
-                  >
-                </a>
-              </figure>
-
-              <div class="p-3 md:p-5">
-                <a href="#">
-                  <h3
-                    class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
-                  >
-                    راهنمای تخصصی مراقبت پوست
-                  </h3>
-                </a>
-
-                <div
-                  class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
-                >
-                  <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
-                  <span>۲۱ آذر ۱۴۰۰</span>
-                </div>
-              </div>
-            </article>
-            <!-- blog item -->
-            <article class="overflow-hidden rounded-[20px] bg-white">
-              <figure class="relative h-42.5 md:h-[240.59px]">
-                <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
-                <a href="#">
-                  <span
-                    class="text-secondary absolute top-[14.64px] right-[12.75px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:px-3 md:py-0.5 md:text-[14px]"
-                    >وبلاگ</span
-                  >
-                </a>
-              </figure>
-
-              <div class="p-3 md:p-5">
-                <a href="#">
-                  <h3
-                    class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
-                  >
-                    راهنمای تخصصی مراقبت پوست
-                  </h3>
-                </a>
-
-                <div
-                  class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
-                >
-                  <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
-                  <span>۲۱ آذر ۱۴۰۰</span>
-                </div>
-              </div>
-            </article>
-            <!-- blog item -->
-            <article class="overflow-hidden rounded-[20px] bg-white">
-              <figure class="relative h-42.5 md:h-[240.59px]">
-                <img class="size-full object-cover" src="./assets/images/blog-image.png" alt="" />
-                <a href="#">
-                  <span
-                    class="text-secondary absolute top-[14.64px] right-[12.75px] inline-block rounded-full bg-white px-2 py-px text-[12px] md:px-3 md:py-0.5 md:text-[14px]"
-                    >وبلاگ</span
-                  >
-                </a>
-              </figure>
-
-              <div class="p-3 md:p-5">
-                <a href="#">
-                  <h3
-                    class="line-clamp-2 pb-3 text-sm leading-6 font-medium text-black md:text-lg md:leading-[100%]"
-                  >
-                    راهنمای تخصصی مراقبت پوست
-                  </h3>
-                </a>
-
-                <div
-                  class="text-tertiary flex items-center gap-1 text-[12px] md:gap-2 md:text-base"
-                >
-                  <img class="size-5 md:size-6" src="./assets/icons/calender-icon.svg" alt="" />
-                  <span>۲۱ آذر ۱۴۰۰</span>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
+        </section>
+      </div>
       <!-- Q&A -->
       <div class="max-sm:bg-[#F7F7F7]">
         <section class="rounded-t-[20px] bg-white px-5 pt-10 pb-15 md:px-0 md:pt-20 md:pb-40">
-          <h2 class="flex w-full flex-col items-start text-[20px] md:items-center md:text-[32px]">
+          <h2 class="flex w-full flex-col items-start text-xl md:items-center md:text-[2rem]">
             <span class="text-primary font-normal">پاسخ‌های</span>
             <span class="text-primary font-bold">سریع و کاربردی</span>
           </h2>
@@ -2721,7 +2749,7 @@
                   class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
                   dir="rtl"
                 >
-                  <span class="text-primary text-[14px] font-medium md:text-base">
+                  <span class="text-primary text-sm font-medium md:text-base">
                     چگونه می‌توانم سفارش خود را ثبت کنم؟
                   </span>
 
@@ -2755,7 +2783,7 @@
                   class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
                   dir="rtl"
                 >
-                  <span class="text-primary text-[14px] font-medium md:text-base">
+                  <span class="text-primary text-sm font-medium md:text-base">
                     چگونه می‌توانم سفارش خود را ثبت کنم؟
                   </span>
 
@@ -2789,7 +2817,7 @@
                   class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
                   dir="rtl"
                 >
-                  <span class="text-primary text-[14px] font-medium md:text-base">
+                  <span class="text-primary text-sm font-medium md:text-base">
                     چگونه می‌توانم سفارش خود را ثبت کنم؟
                   </span>
 
@@ -2823,7 +2851,7 @@
                   class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
                   dir="rtl"
                 >
-                  <span class="text-primary text-[14px] font-medium md:text-base">
+                  <span class="text-primary text-sm font-medium md:text-base">
                     چگونه می‌توانم سفارش خود را ثبت کنم؟
                   </span>
 
@@ -2857,7 +2885,7 @@
                   class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
                   dir="rtl"
                 >
-                  <span class="text-primary text-[14px] font-medium md:text-base">
+                  <span class="text-primary text-sm font-medium md:text-base">
                     چگونه می‌توانم سفارش خود را ثبت کنم؟
                   </span>
 
@@ -2952,166 +2980,170 @@
             </div>
           </div>
         </div>
-        <div class="bg-[#F7F7F7] pt-15 pb-5 md:pb-10">
-          <div class="container-custom">
-            <!-- Achievement -->
-            <div class="grid grid-cols-2 gap-6 px-5 md:grid-cols-4 xl:px-0">
-              <!-- Achievement-item -->
-              <div class="flex flex-col items-center gap-5 md:flex-row">
-                <figure class="size-15">
-                  <img class="size-full" src="./assets/icons/Logistics-icon.svg" alt="" />
-                </figure>
-                <span
-                  class="txet-[14px] text-center font-semibold whitespace-nowrap text-black md:text-[18px]"
-                  >وارد کننده مستقیم اجناس</span
-                >
+        <div class="max-sm:bg-[#F3DFC1]">
+          <div class="rounded-t-[20px] bg-[#F7F7F7] pt-15 pb-5 md:pb-10">
+            <div class="container-custom">
+              <!-- Achievement -->
+              <div class="grid grid-cols-2 gap-6 px-5 md:grid-cols-4 xl:px-0">
+                <!-- Achievement-item -->
+                <div class="flex flex-col items-center gap-5 md:flex-row">
+                  <figure class="size-15">
+                    <img class="size-full" src="./assets/icons/Logistics-icon.svg" alt="" />
+                  </figure>
+                  <span
+                    class="txet-[14px] text-center font-semibold whitespace-nowrap text-black md:text-[18px]"
+                    >وارد کننده مستقیم اجناس</span
+                  >
+                </div>
+                <!-- Achievement-item -->
+                <div class="flex flex-col items-center gap-5 md:flex-row">
+                  <figure class="size-15">
+                    <img class="size-full" src="./assets/icons/price-icon.svg" alt="" />
+                  </figure>
+                  <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                    >مناسب ترین قیمت</span
+                  >
+                </div>
+                <!-- Achievement-item -->
+                <div class="flex flex-col items-center gap-5 md:flex-row">
+                  <figure class="size-15">
+                    <img class="size-full" src="./assets/icons/original-icon.svg" alt="" />
+                  </figure>
+                  <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                    >محصولات 100 دصد اورجینال</span
+                  >
+                </div>
+                <!-- Achievement-item -->
+                <div class="flex flex-col items-center gap-5 md:flex-row">
+                  <figure class="size-15">
+                    <img class="size-full" src="./assets/icons/Background-icon.svg" alt="" />
+                  </figure>
+                  <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
+                    >با 13 سال سابقه درخشان
+                  </span>
+                </div>
               </div>
-              <!-- Achievement-item -->
-              <div class="flex flex-col items-center gap-5 md:flex-row">
-                <figure class="size-15">
-                  <img class="size-full" src="./assets/icons/price-icon.svg" alt="" />
-                </figure>
-                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
-                  >مناسب ترین قیمت</span
-                >
-              </div>
-              <!-- Achievement-item -->
-              <div class="flex flex-col items-center gap-5 md:flex-row">
-                <figure class="size-15">
-                  <img class="size-full" src="./assets/icons/original-icon.svg" alt="" />
-                </figure>
-                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
-                  >محصولات 100 دصد اورجینال</span
-                >
-              </div>
-              <!-- Achievement-item -->
-              <div class="flex flex-col items-center gap-5 md:flex-row">
-                <figure class="size-15">
-                  <img class="size-full" src="./assets/icons/Background-icon.svg" alt="" />
-                </figure>
-                <span class="txet-[14px] text-center font-semibold text-black md:text-[18px]"
-                  >با 13 سال سابقه درخشان
-                </span>
+              <!-- footer like's -->
+              <div
+                class="mt-10 grid grid-cols-2 gap-8 gap-y-10 px-5 md:mt-20 md:grid-cols-4 xl:px-0"
+              >
+                <!-- col-1 -->
+                <div class="flex flex-col">
+                  <h2
+                    class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >
+                    لینک های کاربردی
+                  </h2>
+                  <ul class="flex flex-col gap-6">
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">سوپریم بلاگ</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">درباره ما</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">تماس با ما</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">سوالات متداول</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">شرایط و قوانین</a>
+                    </li>
+                  </ul>
+                </div>
+                <!-- col-2 -->
+                <div class="flex flex-col">
+                  <h2
+                    class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >
+                    خدمات مشتریان
+                  </h2>
+                  <ul class="flex flex-col gap-6">
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">پاسخ به پرسش‌های متداول</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">رویه‌های بازگرداندن کالا</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">شرایط استفاده</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">حریم خصوصی</a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a href="">گزارش باگ</a>
+                    </li>
+                  </ul>
+                </div>
+                <!-- col-3 -->
+                <div class="col-span-2 flex flex-col md:col-span-1">
+                  <h2
+                    class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >
+                    راه های ارتباطی
+                  </h2>
+                  <ul class="flex flex-col gap-6">
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a class="flex gap-2.5" href="">
+                        <img src="./assets/icons/phone-icon.svg" alt="" />
+                        <span>021-22147912</span>
+                      </a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a class="flex gap-2.5" href="">
+                        <img src="./assets/icons/clock-icon.svg" alt="" />
+                        <span>شنبه تا پنجشنبه ۱۱ صبح تا ۸ ظهر</span>
+                      </a>
+                    </li>
+                    <li class="text-secondary text-[14px] font-normal md:text-base">
+                      <a class="flex items-start gap-2.5" href="">
+                        <img src="./assets/icons/location-icon.svg" alt="" />
+                        <span class="leading-7.5"
+                          >تهران سعادت آباد میدان کاج پاساژ سروستان طبقه اول پلاک ۴۷</span
+                        >
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <!-- col-4 -->
+                <div class="col-span-2 flex flex-col md:col-span-1">
+                  <h2
+                    class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
+                  >
+                    نمادهای اعتماد
+                  </h2>
+                  <ul class="flex gap-2">
+                    <li class="">
+                      <img
+                        class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                        src="./assets/icons/symbol-1.svg"
+                        alt=""
+                      />
+                    </li>
+                    <li class="">
+                      <img
+                        class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                        src="./assets/icons/symbol-2.svg"
+                        alt=""
+                      />
+                    </li>
+                    <li class="">
+                      <img
+                        class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
+                        src="./assets/icons/symbol-3.svg"
+                        alt=""
+                      />
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
-            <!-- footer like's -->
-            <div class="mt-10 grid grid-cols-2 gap-8 gap-y-10 px-5 md:mt-20 md:grid-cols-4 xl:px-0">
-              <!-- col-1 -->
-              <div class="flex flex-col">
-                <h2
-                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
-                >
-                  لینک های کاربردی
-                </h2>
-                <ul class="flex flex-col gap-6">
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">سوپریم بلاگ</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">درباره ما</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">تماس با ما</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">سوالات متداول</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">شرایط و قوانین</a>
-                  </li>
-                </ul>
-              </div>
-              <!-- col-2 -->
-              <div class="flex flex-col">
-                <h2
-                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
-                >
-                  خدمات مشتریان
-                </h2>
-                <ul class="flex flex-col gap-6">
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">پاسخ به پرسش‌های متداول</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">رویه‌های بازگرداندن کالا</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">شرایط استفاده</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">حریم خصوصی</a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a href="">گزارش باگ</a>
-                  </li>
-                </ul>
-              </div>
-              <!-- col-3 -->
-              <div class="col-span-2 flex flex-col md:col-span-1">
-                <h2
-                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
-                >
-                  راه های ارتباطی
-                </h2>
-                <ul class="flex flex-col gap-6">
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a class="flex gap-2.5" href="">
-                      <img src="./assets/icons/phone-icon.svg" alt="" />
-                      <span>021-22147912</span>
-                    </a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a class="flex gap-2.5" href="">
-                      <img src="./assets/icons/clock-icon.svg" alt="" />
-                      <span>شنبه تا پنجشنبه ۱۱ صبح تا ۸ ظهر</span>
-                    </a>
-                  </li>
-                  <li class="text-secondary text-[14px] font-normal md:text-base">
-                    <a class="flex items-start gap-2.5" href="">
-                      <img src="./assets/icons/location-icon.svg" alt="" />
-                      <span class="leading-7.5"
-                        >تهران سعادت آباد میدان کاج پاساژ سروستان طبقه اول پلاک ۴۷</span
-                      >
-                    </a>
-                  </li>
-                </ul>
-              </div>
-              <!-- col-4 -->
-              <div class="col-span-2 flex flex-col md:col-span-1">
-                <h2
-                  class="text-primary mb-5 text-[18px] leading-[100%] font-semibold md:text-[20px]"
-                >
-                  نمادهای اعتماد
-                </h2>
-                <ul class="flex gap-2">
-                  <li class="">
-                    <img
-                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
-                      src="./assets/icons/symbol-1.svg"
-                      alt=""
-                    />
-                  </li>
-                  <li class="">
-                    <img
-                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
-                      src="./assets/icons/symbol-2.svg"
-                      alt=""
-                    />
-                  </li>
-                  <li class="">
-                    <img
-                      class="h-25.25 w-[97.45px] rounded-[15px] object-cover"
-                      src="./assets/icons/symbol-3.svg"
-                      alt=""
-                    />
-                  </li>
-                </ul>
-              </div>
-            </div>
+            <p class="mt-12.5 flex justify-center text-sm md:mt-15 md:text-base">
+              تمام حقوق این سایت محفوظ است
+            </p>
           </div>
-          <p class="mt-12.5 flex justify-center text-sm md:mt-15 md:text-base">
-            تمام حقوق این سایت محفوظ است
-          </p>
         </div>
       </footer>
     </div>

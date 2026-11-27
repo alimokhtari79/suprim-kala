@@ -15,23 +15,26 @@ html {
 
 :root {
   --primary: #121113;
+  --primary-70: #000000b2;
   --secondary: #474647;
   --tertiary: #6e6e6f;
   --dark-50: #f2f2f2;
   --dark-100: #e5e5e5;
   --dark-150: #d8d7d8;
   --disabled: #969596;
-  --accent: #00ab7e;
+  --main: #009b72;
 }
 
 @theme {
   --color-primary: var(--primary);
+  --color-primary-70: var(--primary-70);
   --color-secondary: var(--secondary);
   --color-tertiary: var(--tertiary);
   --color-dark-50: var(--dark-50);
   --color-dark-100: var(--dark-100);
   --color-dark-150: var(--dark-150);
   --color-disabled: var(--disabled);
+  --color-main: var(--main);
   --animate-scroll: scroll 30s linear infinite;
 }
 
@@ -1205,5 +1208,35 @@ html {
   }
   .product-filter-panel.is-mobile-modal-panel .product-color-options {
     gap: 8px;
+  }
+}
+
+.banner-swiper .swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  margin-inline: 4px;
+  border-radius: 9999px;
+  background-color: #fff;
+  opacity: 0.6;
+}
+
+.banner-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  .banner-swiper .swiper-slide img {
+    border-radius: 44px;
+  }
+
+  .banner-swiper .swiper-pagination {
+    bottom: 74px !important;
+    padding-block: 6px !important;
+  }
+
+  .banner-swiper .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    margin-inline: 6px;
   }
 }
