@@ -948,7 +948,7 @@
           </p>
 
           <!-- Product Volume -->
-          <fieldset class="order-3 mt-0 flex gap-3 overflow-x-auto md:mt-42">
+          <fieldset class="order-3 mt-0 flex flex-wrap gap-3 md:mt-42">
             <legend class="sr-only">انتخاب حجم محصول</legend>
 
             <label class="shrink-0 cursor-pointer">
@@ -1007,13 +1007,13 @@
           >
             <div class="flex items-center justify-between">
               <h2 id="product-details-title" class="text-base font-semibold">جزئیات محصول</h2>
-              <button type="button" class="text-tertiary text-sm">
+              <a href="#product-content-title" class="text-tertiary text-sm">
                 <span>مشاهده بیشتر</span>
-              </button>
+              </a>
             </div>
 
             <ul
-              class="mt-5 flex w-full min-w-0 touch-pan-x flex-nowrap items-stretch justify-start gap-0 overflow-x-auto overflow-y-hidden overscroll-x-contain md:mt-5 md:justify-between"
+              class="mt-5 flex w-full min-w-0 flex-nowrap items-stretch justify-start gap-0 overflow-x-hidden overflow-y-hidden md:mt-5 md:justify-between"
             >
               <li class="flex w-max shrink-0 flex-col px-3 whitespace-nowrap">
                 <span class="text-tertiary text-sm">سایز</span>
@@ -1132,7 +1132,7 @@
 
       <section aria-label="خدمات فروشگاه" class="container-custom mt-15 md:mt-20 md:py-0">
         <div
-          class="flex w-full min-w-0 touch-pan-x flex-nowrap items-center gap-2 overflow-x-auto overflow-y-hidden overscroll-x-contain px-5 text-sm text-[#777] md:justify-between md:px-0 md:text-[0.93rem]"
+          class="text-tertiary flex w-full min-w-0 flex-nowrap items-center gap-2 overflow-x-hidden overflow-y-hidden px-5 text-sm md:justify-between md:overflow-x-auto md:px-0 md:text-[0.93rem]"
         >
           <span
             class="border-dark-100 flex h-8 w-max shrink-0 items-center gap-2 rounded-full border px-1 whitespace-nowrap md:h-10"
@@ -1226,7 +1226,38 @@
       </section>
 
       <section
+        class="fixed inset-x-4 bottom-[max(92px,env(safe-area-inset-bottom))] z-[80] mx-auto flex h-17.5 max-w-[420px] items-center justify-around justify-between rounded-xl border border-[#0000000D] bg-white p-3 px-2 shadow-[0_4px_20px_#00000010] backdrop-blur-sm md:hidden lg:hidden"
+      >
+        <div class="js-cart-action flex">
+          <!-- Add to Cart -->
+          <button
+            type="button"
+            class="js-add-to-cart flex h-12 w-full cursor-pointer items-center justify-center rounded-full bg-[#00ad83] px-6 text-sm font-semibold text-white"
+          >
+            افزودن به سبد خرید
+          </button>
+
+          <!-- Quantity Controller -->
+          <div
+            class="js-quantity-control hidden h-11 items-center gap-3 rounded-full bg-[#f7f7f7] px-2 text-sm md:h-12 md:gap-5"
+          >
+            <button type="button" aria-label="افزایش تعداد" class="js-increase text-[#888]">
+              <img src="/assets/icons/add.svg" alt="" />
+            </button>
+
+            <span class="js-quantity-value text-lg">۱</span>
+
+            <button type="button" aria-label="کاهش تعداد" class="js-decrease text-[#888]">
+              <img src="/assets/icons/minuse.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <p class="text-lg font-semibold">۱۲۸٬۰۰۰ <span class="text-main">تومان</span></p>
+      </section>
+
+      <section
         aria-labelledby="product-content-title"
+        id="product-detail-section"
         class="mt-17.25 rounded-t-[18px] bg-[#f7f7f7] pt-10 pb-15 max-md:px-5 md:-mx-5 md:mt-20 md:rounded-none md:pt-20 md:pb-20 xl:mx-0"
       >
         <div class="container-custom">

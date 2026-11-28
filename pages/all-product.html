@@ -797,7 +797,7 @@
       <section
         id="products"
         aria-label="فهرست محصولات"
-        class="mt-20 mb-6 grid items-start gap-6 px-7.5 md:mb-25 lg:grid-cols-[280px_minmax(0,1fr)]"
+        class="mt-20 mb-6 grid items-start gap-7.5 px-7.5 md:mb-25 lg:grid-cols-[280px_minmax(0,1fr)]"
       >
         <aside
           class="product-filter-panel hidden rounded-2xl border border-[#d9d9d9] p-6 lg:block"
@@ -830,6 +830,7 @@
                   ><span>از</span
                   ><span class="product-price-field"
                     ><input
+                      class="ring-0 outline-0"
                       type="text"
                       inputmode="numeric"
                       autocomplete="off"
@@ -843,6 +844,7 @@
                   ><span>تا</span
                   ><span class="product-price-field"
                     ><input
+                      class="ring-0 outline-0"
                       type="text"
                       inputmode="numeric"
                       autocomplete="off"
@@ -891,29 +893,21 @@
               ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
             </button>
             <div id="product-brand-options" class="product-filter-options product-brand-options">
-              <label class="product-check-row"
-                ><span class="product-latin-label">ATOUSA ROYAL</span
-                ><span class="product-check-text">آتوسا رویال</span
-                ><input
+              <label class="product-check-row">
+                <input
                   type="checkbox"
                   name="brand"
                   value="atousa-royal"
-                  data-product-filter="brand" /><span
-                  class="product-check-box"
-                  aria-hidden="true"
-                ></span
+                  data-product-filter="brand" />
+                <span class="product-check-text">آتوسا رویال</span>
+                <span class="product-latin-label">ATOUSA ROYAL</span>
+                <span class="product-check-box" aria-hidden="true"></span
               ></label>
-              <label class="product-check-row"
-                ><span class="product-latin-label">ADARISE</span
-                ><span class="product-check-text">آدارز</span
-                ><input
-                  type="checkbox"
-                  name="brand"
-                  value="adarise"
-                  data-product-filter="brand" /><span
-                  class="product-check-box"
-                  aria-hidden="true"
-                ></span
+              <label class="product-check-row">
+                <input type="checkbox" name="brand" value="adarise" data-product-filter="brand" />
+                <span class="product-check-text">آدارز</span>
+                <span class="product-latin-label">ADARISE</span>
+                <span class="product-check-box" aria-hidden="true"></span
               ></label>
             </div>
           </section>

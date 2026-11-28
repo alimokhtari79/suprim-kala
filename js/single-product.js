@@ -23,6 +23,44 @@ document.querySelectorAll('.js-favorite-btn').forEach((button) => {
   });
 });
 
+document.querySelectorAll('.js-cart-action').forEach((container) => {
+  const addButton = container.querySelector('.js-add-to-cart');
+  const quantityControl = container.querySelector('.js-quantity-control');
+  const quantityValue = container.querySelector('.js-quantity-value');
+  const increaseButton = container.querySelector('.js-increase');
+  const decreaseButton = container.querySelector('.js-decrease');
+
+  let quantity = 1;
+
+  const updateQuantity = () => {
+    quantityValue.textContent = new Intl.NumberFormat('fa-IR').format(quantity);
+  };
+
+  addButton.addEventListener('click', () => {
+    addButton.classList.add('hidden');
+    quantityControl.classList.remove('hidden');
+    quantityControl.classList.add('flex');
+
+    updateQuantity();
+  });
+
+  increaseButton.addEventListener('click', () => {
+    quantity++;
+    updateQuantity();
+  });
+
+  decreaseButton.addEventListener('click', () => {
+    if (quantity > 1) {
+      quantity--;
+      updateQuantity();
+    } else {
+      quantityControl.classList.add('hidden');
+      quantityControl.classList.remove('flex');
+      addButton.classList.remove('hidden');
+    }
+  });
+});
+
 const updateProductGallerySelection = (selectedThumbnail) => {
   productGalleryThumbnails.forEach((thumbnail) => {
     const selected = thumbnail === selectedThumbnail;

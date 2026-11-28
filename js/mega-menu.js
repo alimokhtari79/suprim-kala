@@ -101,6 +101,44 @@ if (megaOverlay && megaPanel && desktopMegaTrigger) {
   let isOpen = false;
   let returnFocusTo = null;
   let pageWasScrollLocked = false;
+  let positionFrame = 0;
+
+  const updateDesktopPanelPosition = () => {
+    positionFrame = 0;
+    if (!desktopViewport.matches) {
+      megaPanel.style.removeProperty('top');
+      megaPanel.style.removeProperty('right');
+      megaPanel.style.removeProperty('left');
+      megaPanel.style.removeProperty('width');
+      return;
+    }
+
+    const triggerRect = desktopMegaTrigger.getBoundingClientRect();
+    const viewportWidth = document.documentElement.clientWidth;
+    const panelWidth = Math.min(
+      1050,
+      Math.max(0, viewportWidth - 40),
+      Math.max(0, triggerRect.right - 20)
+    );
+    const maxRight = Math.max(20, viewportWidth - panelWidth - 20);
+    const anchoredRight = viewportWidth - triggerRect.right;
+    const right = Math.min(maxRight, Math.max(0, anchoredRight));
+    const verticalGap = -2;
+
+    megaPanel.style.left = 'auto';
+    megaPanel.style.right = `${right}px`;
+    megaPanel.style.width = `${panelWidth}px`;
+    megaPanel.style.top = `${triggerRect.bottom + verticalGap}px`;
+  };
+
+  const scheduleDesktopPanelPosition = () => {
+    if (!isOpen || positionFrame) return;
+    positionFrame = window.requestAnimationFrame(updateDesktopPanelPosition);
+  };
+
+  window.addEventListener('resize', scheduleDesktopPanelPosition);
+  window.addEventListener('scroll', scheduleDesktopPanelPosition, true);
+  window.visualViewport?.addEventListener('resize', scheduleDesktopPanelPosition);
 
   const currentCategory = () =>
     menuCategories.find((category) => category.key === activeCategory) || menuCategories[1];
@@ -208,6 +246,7 @@ if (megaOverlay && megaPanel && desktopMegaTrigger) {
     megaBackdrop?.classList.add('opacity-100');
     setTriggerExpanded(true);
     document.body.classList.add('overflow-hidden');
+    updateDesktopPanelPosition();
     window.dispatchEvent(new CustomEvent('site:mega-menu-open'));
 
     if (shouldFocus) {
