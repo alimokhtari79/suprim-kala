@@ -6,7 +6,7 @@
     <link href="../dist/output.css" rel="stylesheet" />
     <title>فروشگاه سوپریم کالا</title>
   </head>
-  <body class="pb-[calc(96px+env(safe-area-inset-bottom))] lg:pb-0">
+  <body class="pb-[calc(90px+env(safe-area-inset-bottom))] lg:pb-0">
     <!-- Site header -->
     <!-- Shipping notice -->
     <div class="flex h-10 items-center justify-center bg-[#00AB7E] px-3 text-white lg:h-12">
@@ -79,7 +79,7 @@
         <div class="hidden shrink-0 items-center gap-3 lg:flex">
           <a
             class="flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border border-[#D8D7D8] text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
-            href="#"
+            href="./login.html"
           >
             <img src="/assets/icons/user-icon.svg" alt="" />
             <span>حساب کاربری</span>
@@ -90,7 +90,7 @@
             aria-label="سبد خرید"
           >
             <span
-              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-white"
+              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-xs text-white"
               >۰</span
             >
             <img src="/assets/icons/shopping-basket.svg" alt="" />
@@ -204,7 +204,7 @@
       inert
     >
       <button
-        class="absolute inset-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
+        class="absolute inset-x-0 top-[256px] bottom-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
         type="button"
         aria-label="بستن منوی دسته‌بندی‌ها"
         data-mega-backdrop
@@ -266,7 +266,7 @@
         <!-- Desktop category menu -->
         <div class="hidden h-full min-h-0 gap-5 p-3 lg:flex">
           <nav
-            class="w-[235px] shrink-0 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
+            class="w-[235px] shrink-0 space-y-2 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
             aria-label="دسته‌بندی محصولات"
             data-desktop-category-list
           ></nav>

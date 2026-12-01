@@ -457,6 +457,50 @@ const populateProductSheet = (type) => {
   if (reviewPanel) {
     const panelCopy = reviewPanel.cloneNode(true);
     panelCopy.classList.remove('mt-5');
+
+    panelCopy.classList.remove('items-start', 'overflow-x-auto', 'max-md:gap-2');
+    panelCopy.classList.add('w-full', 'min-w-0', 'flex-col', 'gap-3');
+
+    const [summaryCard, sorting, reviewList, pagination] = Array.from(panelCopy.children);
+    summaryCard?.classList.remove('min-w-83.25', 'bg-[#e9eefa]');
+    summaryCard?.classList.add('w-full', 'min-w-0', 'bg-[#F7F7F7]');
+
+    if (sorting) {
+      sorting.className = 'flex w-full flex-col gap-3 border-t border-[#E5E5E5] pt-4 text-sm';
+
+      const sortOptions = sorting.querySelector(':scope > div');
+      sortOptions?.classList.remove('items-center', 'md:gap-2');
+      sortOptions?.classList.add('flex-col', 'items-start', 'gap-2');
+
+      const sortButtons = sortOptions?.children[1];
+      sortButtons?.classList.remove('items-center', 'gap-2');
+      sortButtons?.classList.add('flex-wrap', 'gap-x-4', 'gap-y-2');
+
+      const activeSort = sortButtons
+        ? Array.from(sortButtons.querySelectorAll('button')).find((button) =>
+            button.classList.contains('text-[#009B72]')
+          )
+        : null;
+      activeSort?.classList.remove('text-[#009B72]');
+      activeSort?.classList.add('font-semibold', 'text-[#00AB7E]');
+    }
+
+    reviewList?.classList.add('w-full', 'min-w-0', 'space-y-3');
+    reviewList?.querySelectorAll(':scope > article').forEach((card) => {
+      card.classList.remove('min-w-83.25');
+      card.classList.add('w-full', 'min-w-0');
+    });
+
+    if (pagination) {
+      pagination.className = 'mx-auto mt-4 flex w-full justify-center gap-2';
+      pagination.querySelectorAll('button').forEach((button, index) => {
+        button.className =
+          index === 0
+            ? 'flex size-9 items-center justify-center rounded-lg bg-[#00AB7E] font-semibold text-white'
+            : 'flex size-9 items-center justify-center rounded-lg border border-[#E5E5E5] text-[#121113] transition-colors hover:border-[#008D69] hover:text-[#008D69] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00AB7E]';
+      });
+    }
+
     content.append(summary, panelCopy);
   } else {
     content.append(summary);

@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="./dist/output.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="./dist/swiper.css" rel="stylesheet" />
     <title>سوپریم کالا</title>
   </head>
-  <body class="pb-[calc(96px+env(safe-area-inset-bottom))] lg:pb-0">
+  <body class="pb-[calc(90px+env(safe-area-inset-bottom))] lg:pb-0">
     <!-- Site header -->
     <!-- Shipping notice -->
     <div class="bg-main flex h-10 items-center justify-center text-white lg:h-12">
@@ -76,7 +76,7 @@
         <div class="hidden shrink-0 items-center gap-3 lg:flex">
           <a
             class="border-dark-150 flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
-            href="#"
+            href="./pages/login.html"
           >
             <svg
               width="24"
@@ -102,21 +102,26 @@
             </svg>
             <span>حساب کاربری</span>
           </a>
-          <a
+          <button
             class="relative flex size-13.5 items-center justify-center rounded-full border-[4px] border-[#00AB7E] bg-[#4FC6A4] transition-all duration-300 ease-out hover:scale-105 hover:bg-[#3DBE99] hover:shadow-[0_4px_14px_rgba(0,171,126,0.22)] active:scale-95"
-            href="#"
+            type="button"
             aria-label="سبد خرید"
+            aria-haspopup="dialog"
+            aria-controls="cart-dialog"
+            aria-expanded="false"
+            data-cart-trigger
           >
             <span
-              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-white"
-              >۰</span
+              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-xs text-white"
+              data-cart-trigger-count
+              >۳</span
             >
             <img src="/assets/icons/shopping-basket.svg" alt="" />
-          </a>
+          </button>
         </div>
 
         <button
-          class="flex h-11.25 w-11 shrink-0 items-center justify-center rounded-full bg-[#F7F7F7] text-[#6E6E6F] transition-[opacity,translate,scale] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-95 motion-reduce:duration-0 lg:hidden"
+          class="flex h-11.25 w-11 shrink-0 items-center justify-center rounded-full bg-[#F7F7F7] text-[#6E6E6F] transition-[opacity,translate,scale] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-[#00AB7E] active:scale-95 motion-reduce:duration-0 max-lg:translate-y-0 max-lg:scale-100 max-lg:transition-opacity max-lg:duration-150 lg:hidden"
           type="button"
           aria-label="جستجو"
           aria-haspopup="dialog"
@@ -229,7 +234,7 @@
       inert
     >
       <button
-        class="absolute inset-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
+        class="absolute inset-x-0 top-[256px] bottom-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
         type="button"
         aria-label="بستن منوی دسته‌بندی‌ها"
         data-mega-backdrop
@@ -291,7 +296,7 @@
         <!-- Desktop category menu -->
         <div class="hidden h-full min-h-0 gap-5 p-3 lg:flex">
           <nav
-            class="w-[235px] shrink-0 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
+            class="w-[235px] shrink-0 space-y-2 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
             aria-label="دسته‌بندی محصولات"
             data-desktop-category-list
           ></nav>
@@ -305,7 +310,7 @@
 
     <!-- Search overlay and responsive search interfaces -->
     <div
-      class="pointer-events-none fixed inset-0 z-[100] opacity-0 transition-opacity duration-300 ease-out motion-reduce:duration-0"
+      class="pointer-events-none fixed inset-0 z-[100] opacity-0 transition-opacity duration-300 ease-out motion-reduce:duration-0 max-lg:duration-150"
       data-search-overlay
       aria-hidden="true"
       inert
@@ -319,7 +324,7 @@
       ></button>
 
       <section
-        class="absolute inset-0 flex h-[100dvh] translate-x-3 translate-y-2 scale-[0.98] flex-col bg-white opacity-0 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 lg:inset-auto lg:top-20 lg:left-1/2 lg:h-auto lg:max-h-[calc(100dvh-64px)] lg:w-[512px] lg:-translate-x-1/2 lg:overflow-hidden lg:rounded-4xl lg:p-2 lg:shadow-[0_16px_60px_#00000026]"
+        class="absolute inset-0 flex h-[100dvh] translate-x-3 translate-y-2 scale-[0.98] flex-col bg-white opacity-0 transition-[opacity,translate,scale] duration-300 ease-out motion-reduce:duration-0 max-lg:translate-x-0 max-lg:translate-y-0 max-lg:scale-100 max-lg:transition-opacity max-lg:duration-150 lg:inset-auto lg:top-20 lg:left-1/2 lg:h-auto lg:max-h-[calc(100dvh-64px)] lg:w-[512px] lg:-translate-x-1/2 lg:overflow-hidden lg:rounded-4xl lg:p-2 lg:shadow-[0_16px_60px_#00000026]"
         role="dialog"
         id="site-search-dialog"
         aria-modal="true"
@@ -856,7 +861,7 @@
       </section>
       <!-- main-banner -->
       <section
-        class="md:container-custom w-full max-w-none overflow-hidden px-2.5 md:mb-30 md:w-screen md:px-0"
+        class="md:container-custom hidden w-full max-w-none overflow-hidden px-2.5 md:mb-30 md:block md:w-screen md:px-0"
         aria-label="بنرهای فروشگاه"
       >
         <div class="swiper banner-swiper w-full">
@@ -903,8 +908,47 @@
           ></div>
         </div>
       </section>
+      <section class="overflow-hidden md:hidden" aria-label="بنرهای موبایل فروشگاه">
+        <div class="swiper mobile-banner-swiper w-full overflow-hidden rounded-[24px]">
+          <div class="swiper-wrapper">
+            <a
+              class="swiper-slide block"
+              href="/pages/single-product.html"
+              aria-label="مشاهده سرم آبرسان"
+            >
+              <img
+                class="block aspect-[1.26] w-full rounded-[24px] object-cover object-top"
+                src="/assets/images/main-slider-mobile.png"
+                alt="سرم آبرسان و اکسیژن‌رسان پوست"
+              />
+            </a>
+            <a
+              class="swiper-slide block"
+              href="/pages/single-product.html"
+              aria-label="مشاهده سرم آبرسان"
+            >
+              <img
+                class="block aspect-[1.26] w-full rounded-[24px] object-cover object-top"
+                src="/assets/images/main-slider-mobile.png"
+                alt="سرم آبرسان و اکسیژن‌رسان پوست"
+              />
+            </a>
+            <a
+              class="swiper-slide block"
+              href="/pages/single-product.html"
+              aria-label="مشاهده سرم آبرسان"
+            >
+              <img
+                class="block aspect-[1.26] w-full rounded-[24px] object-cover object-top"
+                src="/assets/images/main-slider-mobile.png"
+                alt="سرم آبرسان و اکسیژن‌رسان پوست"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
       <!-- Amazing Products -->
-      <section class="overflow-hidden pt-10 pb-15 md:pt-0 md:pb-30" aria-label="محصولات شگفت‌انگیز">
+      <section class="overflow-hidden pb-15 md:pt-0 md:pb-30" aria-label="محصولات شگفت‌انگیز">
         <div
           class="md:container-custom flex flex-col gap-3 md:flex-row md:items-center md:gap-5 md:px-5 xl:px-0"
         >
@@ -3162,9 +3206,130 @@
         </div>
       </footer>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Shopping cart dialog -->
+    <div class="cart-overlay" data-cart-overlay aria-hidden="true" inert>
+      <button
+        class="cart-backdrop"
+        type="button"
+        aria-label="بستن سبد خرید"
+        data-cart-close
+      ></button>
+      <button class="cart-close" type="button" aria-label="بستن سبد خرید" data-cart-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+      <section
+        class="cart-dialog"
+        id="cart-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cart-title"
+        tabindex="-1"
+        data-cart-dialog
+      >
+        <header class="cart-header">
+          <h2 id="cart-title">سبد خرید</h2>
+          <span><b data-cart-item-count>۳</b> محصول</span>
+        </header>
+        <div class="cart-items" data-cart-items>
+          <article class="cart-item" data-cart-item>
+            <img
+              class="cart-item-image"
+              src="/assets/images/prime-jel.png"
+              alt="ژل آبرسان قوی پرایم حجم 50 میلی لیتر"
+            />
+            <div class="cart-item-details">
+              <h3>ژل آبرسان قوی پرایم حجم 50 میلی لیتر</h3>
+              <div class="cart-item-meta">
+                <div class="cart-item-price">
+                  <div class="cart-prices">
+                    <span class="cart-discount">٪۱۱</span><del>۶۸۰,۰۰۰ تومان</del>
+                  </div>
+                  <p><strong>۶۰۰,۰۰۰</strong> تومان</p>
+                </div>
+                <div class="cart-quantity" aria-label="تعداد محصول">
+                  <button type="button" aria-label="کاهش تعداد" data-quantity-change="-1">−</button>
+                  <span data-quantity-value>۱</span>
+                  <button type="button" aria-label="افزایش تعداد" data-quantity-change="1">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="cart-item" data-cart-item>
+            <img
+              class="cart-item-image"
+              src="/assets/images/prime-jel.png"
+              alt="ژل آبرسان قوی پرایم حجم 50 میلی لیتر"
+            />
+            <div class="cart-item-details">
+              <h3>ژل آبرسان قوی پرایم حجم 50 میلی لیتر</h3>
+              <div class="cart-item-meta">
+                <div class="cart-item-price">
+                  <div class="cart-prices">
+                    <span class="cart-discount">٪۱۱</span><del>۶۸۰,۰۰۰ تومان</del>
+                  </div>
+                  <p><strong>۶۰۰,۰۰۰</strong> تومان</p>
+                </div>
+                <div class="cart-quantity" aria-label="تعداد محصول">
+                  <button type="button" aria-label="کاهش تعداد" data-quantity-change="-1">−</button>
+                  <span data-quantity-value>۱</span>
+                  <button type="button" aria-label="افزایش تعداد" data-quantity-change="1">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="cart-item" data-cart-item>
+            <img
+              class="cart-item-image"
+              src="/assets/images/prime-jel.png"
+              alt="ژل آبرسان قوی پرایم حجم 50 میلی لیتر"
+            />
+            <div class="cart-item-details">
+              <h3>ژل آبرسان قوی پرایم حجم 50 میلی لیتر</h3>
+              <div class="cart-item-meta">
+                <div class="cart-item-price">
+                  <div class="cart-prices">
+                    <span class="cart-discount">٪۱۱</span><del>۶۸۰,۰۰۰ تومان</del>
+                  </div>
+                  <p><strong>۶۰۰,۰۰۰</strong> تومان</p>
+                </div>
+                <div class="cart-quantity" aria-label="تعداد محصول">
+                  <button type="button" aria-label="کاهش تعداد" data-quantity-change="-1">−</button>
+                  <span data-quantity-value>۱</span>
+                  <button type="button" aria-label="افزایش تعداد" data-quantity-change="1">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <footer class="cart-footer">
+          <div class="cart-shipping">
+            <span>یک میلیون مانده تا ارسال رایگان</span>
+            <div class="cart-shipping-track"><span></span></div>
+          </div>
+          <div class="cart-checkout">
+            <div class="cart-total">
+              <span>مبلغ قابل پرداخت</span>
+              <p>
+                <span class="cart-discount">٪۱۱</span><del data-cart-original-total>۲,۰۴۰,۰۰۰</del
+                ><strong data-cart-total>۱,۸۰۰,۰۰۰</strong> تومان
+              </p>
+            </div>
+            <button type="button" data-cart-checkout>ثبت سفارش</button>
+          </div>
+        </footer>
+      </section>
+    </div>
+
+    <script src="./dist/swiper.js" defer></script>
     <script src="./js/index.js" defer></script>
     <script src="./js/mega-menu.js" defer></script>
     <script src="./js/site-navigation.js" defer></script>
+    <script src="./js/cart-dialog.js" defer></script>
   </body>
 </html>

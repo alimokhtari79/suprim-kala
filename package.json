@@ -6,6 +6,10 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npx @tailwindcss/cli -i ./src/styles/input.css -o ./dist/output.css --watch",
+    "build": "npm run build:css && npm run build:swiper",
+    "build:css": "tailwindcss -i ./src/styles/input.css -o ./dist/output.css",
+    "build:swiper": "esbuild ./js/swiper-entry.js --bundle --minify --format=iife --target=es2017 --outfile=./dist/swiper.js",
+    "dev:swiper": "esbuild ./js/swiper-entry.js --bundle --format=iife --target=es2017 --outfile=./dist/swiper.js --watch",
     "format:tailwind": "prettier --write ."
   },
   "keywords": [],
@@ -13,9 +17,11 @@
   "license": "ISC",
   "dependencies": {
     "@tailwindcss/cli": "^4.3.3",
+    "swiper": "11.2.10",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "prettier": "^3.9.6",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }

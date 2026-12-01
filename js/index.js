@@ -1,51 +1,97 @@
 const bannerSliderElement = document.querySelector('.banner-swiper');
 const bannerPaginationElement = bannerSliderElement?.querySelector('.swiper-pagination');
+const mobileBannerSliderElement = document.querySelector('.mobile-banner-swiper');
+const desktopBannerBreakpoint = window.matchMedia('(min-width: 768px)');
+let bannerSwiper = null;
+let mobileBannerSwiper = null;
 
-if (bannerSliderElement && bannerPaginationElement && window.Swiper && !bannerSliderElement.swiper) {
-  const bannerSwiper = new window.Swiper(bannerSliderElement, {
-    loop: true,
-    slidesPerView: 1,
-    spaceBetween: 0,
-    speed: 600,
-    autoHeight: true,
-    grabCursor: true,
-    allowTouchMove: true,
-    threshold: 5,
-    breakpoints: {
-      768: {
-        spaceBetween: 8,
-      },
-    },
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false,
-    },
-    pagination: {
-      el: bannerPaginationElement,
-      clickable: true,
-      bulletElement: 'button',
-      bulletClass: 'swiper-pagination-bullet',
-      bulletActiveClass: 'swiper-pagination-bullet-active',
-      renderBullet: (index, className) =>
-        `<button class="${className}" type="button" aria-label="نمایش بنر ${index + 1}"></button>`,
-    },
-  });
+function updateBannerSliders() {
+  if (!window.Swiper) return;
 
-  bannerSliderElement.addEventListener('click', (event) => {
-    if (!bannerSwiper.allowClick || event.target.closest('.swiper-pagination')) return;
+  if (desktopBannerBreakpoint.matches) {
+    if (mobileBannerSwiper) {
+      mobileBannerSwiper.destroy(true, true);
+      mobileBannerSwiper = null;
+    }
 
-    const slideElement = event.target.closest('.swiper-slide');
-    const destination = slideElement?.dataset.href;
-    if (destination) window.location.assign(destination);
-  });
+    if (bannerSliderElement && bannerPaginationElement && !bannerSwiper) {
+      bannerSwiper = new window.Swiper(bannerSliderElement, {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 0,
+        speed: 600,
+        autoHeight: true,
+        grabCursor: true,
+        allowTouchMove: true,
+        threshold: 5,
+        breakpoints: {
+          768: {
+            spaceBetween: 8,
+          },
+        },
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: bannerPaginationElement,
+          clickable: true,
+          bulletElement: 'button',
+          bulletClass: 'swiper-pagination-bullet',
+          bulletActiveClass: 'swiper-pagination-bullet-active',
+          renderBullet: (index, className) =>
+            `<button class="${className}" type="button" aria-label="نمایش بنر ${index + 1}"></button>`,
+        },
+      });
 
-  bannerSliderElement.querySelectorAll('img').forEach((image) => {
-    const updateBannerHeight = () => bannerSwiper.updateAutoHeight(0);
+      bannerSliderElement.addEventListener('click', (event) => {
+        if (!bannerSwiper.allowClick || event.target.closest('.swiper-pagination')) return;
 
-    image.addEventListener('load', updateBannerHeight);
-    if (image.complete) updateBannerHeight();
-  });
+        const slideElement = event.target.closest('.swiper-slide');
+        const destination = slideElement?.dataset.href;
+        if (destination) window.location.assign(destination);
+      });
+
+      bannerSliderElement.querySelectorAll('img').forEach((image) => {
+        const updateBannerHeight = () => bannerSwiper?.updateAutoHeight(0);
+
+        image.addEventListener('load', updateBannerHeight);
+        if (image.complete) updateBannerHeight();
+      });
+    }
+  } else {
+    if (bannerSwiper) {
+      bannerSwiper.destroy(true, true);
+      bannerSwiper = null;
+    }
+
+    if (mobileBannerSliderElement && !mobileBannerSwiper) {
+      mobileBannerSwiper = new window.Swiper(mobileBannerSliderElement, {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 0,
+        speed: 600,
+        autoHeight: true,
+        grabCursor: true,
+        threshold: 5,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+      });
+
+      mobileBannerSliderElement.querySelectorAll('img').forEach((image) => {
+        const updateMobileBannerHeight = () => mobileBannerSwiper?.updateAutoHeight(0);
+
+        image.addEventListener('load', updateMobileBannerHeight);
+        if (image.complete) updateMobileBannerHeight();
+      });
+    }
+  }
 }
+
+updateBannerSliders();
+desktopBannerBreakpoint.addEventListener('change', updateBannerSliders);
 
 const amazingProductsSliderElement = document.querySelector('.amazing-products-swiper');
 const amazingProductsDesktop = window.matchMedia('(min-width: 768px)');

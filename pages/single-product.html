@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="../dist/output.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="../dist/swiper.css" rel="stylesheet" />
     <title>ژل آبرسان قوی پرایم | سوپریم کالا</title>
   </head>
-  <body class="text-primary overflow-x-hidden pb-[calc(96px+env(safe-area-inset-bottom))] lg:pb-0">
+  <body class="text-primary overflow-x-hidden pb-[calc(90px+env(safe-area-inset-bottom))] lg:pb-0">
     <!-- Site header -->
     <!-- Shipping notice -->
     <div class="flex h-10 items-center justify-center bg-[#00AB7E] px-3 text-white lg:h-12">
@@ -80,7 +80,7 @@
         <div class="hidden shrink-0 items-center gap-3 lg:flex">
           <a
             class="flex h-14 w-44.75 items-center justify-center gap-1.5 rounded-full border border-[#D8D7D8] text-[16px] font-semibold text-black transition-colors duration-200 hover:border-[#00AB7E] hover:text-[#008D69]"
-            href="#"
+            href="./login.html"
           >
             <img src="/assets/icons/user-icon.svg" alt="" />
             <span>حساب کاربری</span>
@@ -91,7 +91,7 @@
             aria-label="سبد خرید"
           >
             <span
-              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-white"
+              class="absolute -top-0.5 -left-1.5 flex size-4 items-center justify-center rounded-full bg-[#008F69] text-xs text-white"
               >۰</span
             >
             <img src="/assets/icons/shopping-basket.svg" alt="" />
@@ -205,7 +205,7 @@
       inert
     >
       <button
-        class="absolute inset-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
+        class="absolute inset-x-0 top-[256px] bottom-0 hidden bg-black/40 opacity-0 transition-opacity duration-200 ease-out motion-reduce:duration-0 lg:block"
         type="button"
         aria-label="بستن منوی دسته‌بندی‌ها"
         data-mega-backdrop
@@ -267,7 +267,7 @@
         <!-- Desktop category menu -->
         <div class="hidden h-full min-h-0 gap-5 p-3 lg:flex">
           <nav
-            class="w-[235px] shrink-0 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
+            class="w-[235px] shrink-0 space-y-2 overflow-y-auto overscroll-contain rounded-3xl bg-[#F7F7F7] px-3 py-3"
             aria-label="دسته‌بندی محصولات"
             data-desktop-category-list
           ></nav>
@@ -1132,22 +1132,8 @@
 
       <section aria-label="خدمات فروشگاه" class="container-custom mt-15 md:mt-20 md:py-0">
         <div
-          class="text-tertiary flex w-full min-w-0 flex-nowrap items-center gap-2 overflow-x-hidden overflow-y-hidden px-5 text-sm md:justify-between md:overflow-x-auto md:px-0 md:text-[0.93rem]"
+          class="text-tertiary flex w-full min-w-0 flex-nowrap items-center gap-2 overflow-x-hidden overflow-y-hidden px-5 text-sm md:overflow-x-auto md:px-0 md:text-[0.93rem]"
         >
-          <span
-            class="border-dark-100 flex h-8 w-max shrink-0 items-center gap-2 rounded-full border px-1 whitespace-nowrap md:h-10"
-          >
-            <img src="/assets/icons/badge.svg" alt="" class="size-6 shrink-0 md:size-8" />
-            مشاوره تخصصی
-          </span>
-
-          <span
-            class="border-dark-100 flex h-8 w-max shrink-0 items-center gap-2 rounded-full border px-1 whitespace-nowrap md:h-10"
-          >
-            <img src="/assets/icons/badge.svg" alt="" class="size-6 shrink-0 md:size-8" />
-            مشاوره تخصصی
-          </span>
-
           <span
             class="border-dark-100 flex h-8 w-max shrink-0 items-center gap-2 rounded-full border px-1 whitespace-nowrap md:h-10"
           >
@@ -2542,7 +2528,7 @@
       </footer>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="../dist/swiper.js" defer></script>
     <script src="/js/single-product.js" defer></script>
     <script src="/js/index.js" defer></script>
     <script src="/js/mega-menu.js" defer></script>
