@@ -715,6 +715,47 @@ if (productContentToggle && productContentGrid) {
   });
 }
 
+const reviewVoteSelections = new Map();
+const reviewVoteCountFormatter = new Intl.NumberFormat('fa-IR');
+
+document.addEventListener('click', (event) => {
+  const voteButton = event.target.closest('[data-review-vote]');
+  const reviewCard = voteButton?.closest('[data-review-card]');
+  const reviewId = reviewCard?.dataset.reviewCard;
+  if (!voteButton || !reviewCard || !reviewId) return;
+
+  const selectedVote = reviewVoteSelections.get(reviewId) ?? '';
+  const nextVote =
+    selectedVote === voteButton.dataset.reviewVote ? '' : voteButton.dataset.reviewVote;
+
+  if (nextVote) reviewVoteSelections.set(reviewId, nextVote);
+  else reviewVoteSelections.delete(reviewId);
+
+  document.querySelectorAll('[data-review-card]').forEach((card) => {
+    if (card.dataset.reviewCard !== reviewId) return;
+    card.dataset.selectedVote = nextVote;
+
+    card.querySelectorAll('[data-review-vote]').forEach((button) => {
+      const voteType = button.dataset.reviewVote;
+      const isSelected = voteType === nextVote;
+      const isLike = voteType === 'like';
+      button.setAttribute('aria-pressed', String(isSelected));
+      button.classList.toggle('text-primary', !isSelected);
+      button.classList.toggle('text-[#00AB7E]', isSelected && isLike);
+      button.classList.toggle('text-[#E12929]', isSelected && !isLike);
+      const icon = button.querySelector('[data-review-vote-icon]');
+      icon?.classList.toggle('fill-current', isSelected);
+      icon?.classList.toggle('fill-none', !isSelected);
+
+      const count = button.querySelector('[data-review-vote-count]');
+      if (count) {
+        const baseCount = Number(count.dataset.baseCount ?? 0);
+        count.textContent = reviewVoteCountFormatter.format(baseCount + Number(isSelected));
+      }
+    });
+  });
+});
+
 const productReviewDialog = document.getElementById('product-review-modal');
 
 if (productReviewDialog && typeof productReviewDialog.showModal === 'function') {
