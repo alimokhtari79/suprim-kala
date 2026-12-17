@@ -799,7 +799,7 @@
       <section
         id="products"
         aria-label="فهرست محصولات"
-        class="mt-20 mb-6 grid items-start gap-7.5 px-7.5 md:mb-25 lg:grid-cols-[280px_minmax(0,1fr)]"
+        class="mb-6 grid items-start gap-7.5 px-7.5 md:mt-20 md:mb-25 lg:grid-cols-[280px_minmax(0,1fr)]"
       >
         <aside
           class="product-filter-panel hidden rounded-2xl border border-[#d9d9d9] p-6 lg:block"
@@ -1072,7 +1072,7 @@
               class="mobile-product-action"
               data-open-product-sort
               aria-haspopup="dialog"
-              aria-controls="mobile-product-sort"
+              aria-controls="mobile-product-filter"
               aria-expanded="false"
             >
               <svg
@@ -1089,7 +1089,7 @@
                   stroke-linejoin="round"
                 />
               </svg>
-              مرتب‌سازی
+              <span data-sort-label>مرتب‌سازی: جدیدترین</span>
             </button>
           </div>
           <div class="mb-5 flex min-h-2 items-center justify-between gap-3 lg:mb-6 lg:min-h-6">
@@ -1493,14 +1493,12 @@
             <button type="button" class="mobile-filter-clear" data-mobile-clear-filters>
               حذف فیلترها
             </button>
-            <div class="filter-brand-mark" aria-label="پاپیون">
-              <strong>پاپیون</strong>
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <path
-                  d="M16.9 17.2C11.6 5.2 4.2 2.8 2.1 7.4c-2 4.4 3.4 10.2 14.8 12.2-8.3-1.1-12 2.7-10 6.4 2.1 3.6 6.3 2.5 11.1-4.6-4.2 8.8-2.1 13.1 1.1 12.8 3.2-.3 4.4-5 0-14.4 5.3 11.7 11.8 13.4 13.8 9.3 2.1-4.4-3.8-9.4-14.4-11.5 8.4 1 11.7-2.7 9.8-6.1-1.9-3.4-6.3-2.5-10.8 4.7 4-8.4 2.2-12.7-1-12.4-3.3.3-4.3 5.1.4 15.4Z"
-                  fill="currentColor"
-                />
-              </svg>
+            <div class="filter-brand-mark" aria-label="سوپریم کالا">
+              <img src="/assets/icons/main-logo.svg" alt="" />
+              <span class="filter-brand-text">
+                <strong>سوپریم کالا</strong>
+                <span>لوازم بهداشتی و آرایشی</span>
+              </span>
             </div>
             <button
               type="button"
@@ -1536,14 +1534,12 @@
       <dialog id="mobile-product-sort" class="mobile-filter-dialog" aria-label="مرتب‌سازی محصولات">
         <div class="mobile-filter-shell">
           <header class="mobile-filter-header">
-            <div class="filter-brand-mark" aria-label="پاپیون">
-              <strong>پاپیون</strong
-              ><svg viewBox="0 0 36 36" aria-hidden="true">
-                <path
-                  d="M16.9 17.2C11.6 5.2 4.2 2.8 2.1 7.4c-2 4.4 3.4 10.2 14.8 12.2-8.3-1.1-12 2.7-10 6.4 2.1 3.6 6.3 2.5 11.1-4.6-4.2 8.8-2.1 13.1 1.1 12.8 3.2-.3 4.4-5 0-14.4 5.3 11.7 11.8 13.4 13.8 9.3 2.1-4.4-3.8-9.4-14.4-11.5 8.4 1 11.7-2.7 9.8-6.1-1.9-3.4-6.3-2.5-10.8 4.7 4-8.4 2.2-12.7-1-12.4-3.3.3-4.3 5.1.4 15.4Z"
-                  fill="currentColor"
-                />
-              </svg>
+            <div class="filter-brand-mark" aria-label="سوپریم کالا">
+              <img src="/assets/icons/main-logo.svg" alt="" />
+              <span class="filter-brand-text">
+                <strong>سوپریم کالا</strong>
+                <span>لوازم بهداشتی و آرایشی</span>
+              </span>
             </div>
             <button
               type="button"

@@ -18,7 +18,7 @@ function updateBannerSliders() {
       bannerSwiper = new window.Swiper(bannerSliderElement, {
         loop: true,
         slidesPerView: 1,
-        spaceBetween: 0,
+        spaceBetween: 20,
         speed: 600,
         autoHeight: true,
         grabCursor: true,
@@ -26,7 +26,7 @@ function updateBannerSliders() {
         threshold: 5,
         breakpoints: {
           768: {
-            spaceBetween: 8,
+            spaceBetween: 20,
           },
         },
         autoplay: {
@@ -69,7 +69,7 @@ function updateBannerSliders() {
       mobileBannerSwiper = new window.Swiper(mobileBannerSliderElement, {
         loop: true,
         slidesPerView: 1,
-        spaceBetween: 0,
+        spaceBetween: 12,
         speed: 600,
         autoHeight: true,
         grabCursor: true,

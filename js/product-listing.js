@@ -89,6 +89,9 @@ const sortProductCards = (sort) => {
   sortButtons.forEach((button) => {
     button.setAttribute('aria-pressed', String(button.dataset.sort === sort));
   });
+  const selectedLabel = sortButtons.find((button) => button.dataset.sort === sort)?.textContent.trim();
+  const triggerLabel = sortTrigger?.querySelector('[data-sort-label]');
+  if (triggerLabel && selectedLabel) triggerLabel.textContent = `مرتب‌سازی: ${selectedLabel}`;
   const cards = [...originalProducts];
   if (sort === 'low') cards.sort((a, b) => Number(a.dataset.price) - Number(b.dataset.price));
   if (sort === 'high') cards.sort((a, b) => Number(b.dataset.price) - Number(a.dataset.price));
@@ -306,7 +309,7 @@ sortProductCards(activeSort);
 applyProductFilters();
 
 filterTrigger?.addEventListener('click', () => openDialog(filterDialog, filterTrigger));
-sortTrigger?.addEventListener('click', () => openDialog(sortDialog, sortTrigger));
+sortTrigger?.addEventListener('click', () => openDialog(filterDialog, sortTrigger));
 
 document.addEventListener('click', (event) => {
   const closeButton = event.target.closest('[data-close-product-dialog]');

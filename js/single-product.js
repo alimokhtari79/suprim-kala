@@ -112,7 +112,9 @@ productGalleryThumbnails.forEach((thumbnail) => {
 
 if (productGalleryElement && window.Swiper) {
   const productGalleryWrapper = productGalleryElement.querySelector('.product-gallery-wrapper');
-  const productGallerySlides = Array.from(productGalleryWrapper?.children ?? []);
+  const productGallerySlides = Array.from(
+    productGalleryWrapper?.querySelectorAll('[data-product-gallery-thumbnail]') ?? []
+  );
   let productGallerySwiper = null;
 
   const syncProductGallery = () => {
@@ -137,10 +139,8 @@ if (productGalleryElement && window.Swiper) {
         pagination: {
           el: productGalleryElement.querySelector('.product-gallery-pagination'),
           clickable: true,
-          bulletClass:
-            'swiper-pagination-bullet !mx-0.5 !size-[5px] !rounded-full !bg-[#d9d9d9] !opacity-100',
-          bulletActiveClass:
-            'swiper-pagination-bullet-active !mx-0.5 !size-[5px] !rounded-full !bg-[#171719] !opacity-100',
+          bulletClass: 'swiper-pagination-bullet',
+          bulletActiveClass: 'swiper-pagination-bullet-active',
         },
       });
     }
@@ -409,14 +409,14 @@ const populateProductSheet = (type) => {
       const [label, value] = item.querySelectorAll('span');
       const row = document.createElement('div');
       row.className =
-        'flex items-start justify-between gap-5 border-b border-[#f0eef4] py-4 last:border-b-0';
+        'flex items-start justify-start gap-3 border-b border-[#f0eef4] py-4 last:border-b-0';
 
       const term = document.createElement('dt');
-      term.className = 'shrink-0 text-right text-sm text-[#777]';
+      term.className = 'w-[120px] shrink-0 text-right text-sm text-[#777]';
       term.textContent = label?.textContent.trim() ?? '';
 
       const description = document.createElement('dd');
-      description.className = 'text-left text-sm leading-7 text-primary';
+      description.className = 'min-w-0 flex-1 text-right text-sm leading-7 text-primary';
       description.textContent = value?.textContent.trim() ?? '';
 
       row.append(term, description);

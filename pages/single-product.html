@@ -7,7 +7,7 @@
     <link href="../dist/swiper.css" rel="stylesheet" />
     <title>ژل آبرسان قوی پرایم | سوپریم کالا</title>
   </head>
-  <body class="text-primary overflow-x-hidden pb-[calc(90px+env(safe-area-inset-bottom))] lg:pb-0">
+  <body class="text-primary overflow-x-clip md:overflow-x-hidden pb-[calc(90px+env(safe-area-inset-bottom))] lg:pb-0">
     <!-- Site header -->
     <!-- Shipping notice -->
     <div class="flex h-10 items-center justify-center bg-[#00AB7E] px-3 text-white lg:h-12">
@@ -801,7 +801,7 @@
 
       <section
         aria-label="مشخصات محصول"
-        class="container-custom grid grid-cols-1 gap-0 min-[768px]:grid-cols-[minmax(0,1fr)_minmax(0,0.97fr)] min-[768px]:gap-8 min-[1300px]:grid-cols-[600px_668px] min-[1300px]:justify-center"
+        class="product-overview container-custom grid grid-cols-1 gap-0 max-md:rounded-t-[18px] max-md:bg-[#f7f7f7] min-[768px]:grid-cols-[minmax(0,1fr)_minmax(0,0.97fr)] min-[768px]:gap-8 min-[1300px]:grid-cols-[600px_668px] min-[1300px]:justify-center"
       >
         <div
           class="product-gallery swiper relative order-1 h-[290px] w-full overflow-hidden rounded-t-[18px] bg-[#f7f7f7] min-[1300px]:w-[600px] md:order-1 md:h-auto md:w-full md:rounded-none md:bg-transparent"
@@ -811,7 +811,7 @@
             class="product-gallery-wrapper flex transition-transform min-[768px]:grid min-[768px]:w-full min-[768px]:grid-cols-5 min-[768px]:gap-2 min-[1300px]:w-[600px] min-[1300px]:grid-cols-[repeat(5,113px)] min-[1300px]:grid-rows-[600px_113px] min-[1300px]:justify-center"
           >
             <figure
-              class="product-gallery-slide flex aspect-square h-full w-full shrink-0 items-center justify-center min-[1300px]:h-[600px] min-[1300px]:w-[600px] md:col-span-5 md:row-span-1 md:h-auto md:w-full md:justify-self-center md:overflow-hidden md:rounded-[20px] md:bg-[#f7f7f7]"
+              class="max-md:hidden flex aspect-square h-full w-full shrink-0 items-center justify-center min-[1300px]:h-[600px] min-[1300px]:w-[600px] md:col-span-5 md:row-span-1 md:h-auto md:w-full md:justify-self-center md:overflow-hidden md:rounded-[20px] md:bg-[#f7f7f7]"
               data-product-main-image
             >
               <img
@@ -877,7 +877,7 @@
             </figure>
           </div>
           <div
-            class="product-gallery-pagination !top-auto !bottom-3 flex justify-center gap-1 md:hidden"
+            class="product-gallery-pagination md:hidden"
             aria-label="انتخاب تصویر"
           ></div>
           <div
@@ -918,7 +918,7 @@
         </div>
 
         <div
-          class="relative z-10 order-2 -mt-0 flex flex-col rounded-t-2xl bg-white px-5 pt-10 md:order-2 md:mt-0 md:rounded-none md:px-0 md:pt-0"
+          class="relative z-10 order-2 -mt-0 flex flex-col rounded-t-[20px] bg-white px-5 pt-10 md:order-2 md:mt-0 md:rounded-none md:px-0 md:pt-0"
         >
           <!-- Product Header -->
           <div class="order-1 flex flex-col">
@@ -1243,6 +1243,7 @@
         <p class="text-lg font-semibold">۱۲۸٬۰۰۰ <span class="text-main">تومان</span></p>
       </section>
 
+      <div class="product-detail-layers">
       <section
         aria-labelledby="product-content-title"
         id="product-detail-section"
@@ -1379,7 +1380,7 @@
         </div>
       </section>
 
-      <section class="container-custom py-10 pb-15 text-xl md:py-25 md:text-[32px]">
+      <section id="similar-products" class="container-custom py-10 pb-15 text-xl md:py-25 md:text-[32px]">
         <h2 class="font-semibold max-md:px-5 md:mb-7">محصولات مشابه</h2>
         <div class="flex justify-between gap-3 overflow-x-auto px-5 pt-5 md:gap-0 md:pt-7 xl:px-0">
           <!-- best selling list product-card__vertical -->
@@ -1631,6 +1632,7 @@
           </article>
         </div>
       </section>
+      </div>
       <section
         id="reviews"
         class="container-custom mb-15 grid max-md:px-5 md:mb-41 md:gap-15 lg:grid-cols-[274px_minmax(0,1fr)]"
